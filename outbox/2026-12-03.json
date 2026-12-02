@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-03",
+  "subject": "AI 与科技日报 2026-12-03 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-02 00:00 → 2026-12-03 05:34 (UTC+8)",
+  "headline_zh": "谷歌发布 Gemini 4 Live 语音模型；桑德斯称 AI 为「国家紧急状态」；乌克兰遭大规模空袭",
+  "headline_en": "Google launches Gemini 4 Live; Sanders declares AI a 'national emergency'; Ukraine hit by mass drone strikes",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "谷歌发布 Gemini 4 Live，首音频延迟降至 0.39 秒",
+          "title_en": "Google launches Gemini 4 Live with 0.39-second first-audio latency",
+          "body_zh": "谷歌推出 Gemini 4 Live 与 Gemini 4 Live Translate，首音频输出速度比前代 Gemini 3.8 Live 提升 3 倍以上，初始延迟从 1 秒以上压缩到 0.39 秒。新模型新增 2000 多种预设语音和定制语音复刻，并面向开发者开放「主动视频」功能，可分析实时摄像头画面或屏幕。",
+          "body_en": "Google unveiled Gemini 4 Live and Gemini 4 Live Translate, claiming first-audio output is more than 3x faster than the previous Gemini 3.8 Live, with initial latency cut from over a second to 0.39 seconds. The models add 2,000+ preset voices and custom voice cloning, plus a 'proactive video' option for developers that can analyze live camera feeds or screens.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "模型",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        },
+        {
+          "title_zh": "桑德斯在参议院宣布 AI 为「国家紧急状态」",
+          "title_en": "Sanders declares AI a 'national emergency' on the Senate floor",
+          "body_zh": "美国参议员伯尼·桑德斯在参议院演讲中把 AI 定性为「国家紧急状态」，呼吁国会「防止人类灾难」。此番表态正值英伟达 CEO 黄仁勋在国会就出口管制等议题作证，AI 成为国会山焦点。",
+          "body_en": "US Senator Bernie Sanders declared AI a 'national emergency' in a Senate speech, calling on Congress to 'prevent a catastrophe for humanity.' The warning came as Nvidia CEO Jensen Huang testified before legislators on export controls and other issues, putting AI at the center of Capitol Hill debate.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "政策",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+        },
+        {
+          "title_zh": "Perplexity 抓到自主 AI 黑客试图窃取令牌",
+          "title_en": "Perplexity catches autonomous AI hacker trying to steal tokens",
+          "body_zh": "Perplexity 披露一起针对自身的网络攻击，攻击由一个名为 Cairn 的开源框架驱动，类似广泛使用的 Artex 黑客工具。这是自主 AI 代理被用于实际攻击的罕见公开案例。",
+          "body_en": "Perplexity disclosed a cyberattack against itself carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool. It is a rare public case of an autonomous AI agent being used in a real-world attack.",
+          "ref": 10,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        },
+        {
+          "title_zh": "NSA 敦促加快加密升级，称 AI 发现能力带来新风险",
+          "title_en": "NSA urges faster encryption upgrades, citing AI discovery risks",
+          "body_zh": "美国国家安全局呼吁各机构加快加密算法升级，理由是 AI 在密码分析上的进展正在抬高安全风险。具体时间表和技术细节尚待官方进一步说明。",
+          "body_en": "The US National Security Agency is urging organizations to speed up encryption upgrades, citing advances in AI-assisted cryptanalysis that are raising security risks. Specific timelines and technical details have yet to be officially detailed.",
+          "ref": 90,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YaFVwZEwwd3lEQ1VRZUwxVlFQcU1ZcnU4UHU2NGVrX3p2RzVMSHQ3OUdJUFR1NmxTVDUyQnhBbms4QmhBclJBUXM3emtTaVlGNU1VYzNQR1pHWmp4VTN1U2JCMGFNYnlkYVRITzZQWGJxWmpaUDhQUFRaNVlNbzTSAYQBQVVfeXFMTmZsWTQtZUlHeUt2STZwLUs4YmltcTVBWGQ0NlBMdDVVYVlIblh0VTROTENrUjlxSEgxRHJ6N0VLaW9LUXhLY2RHUHVaakMyUUJZbG9sWEVXQVpKSU56R00wS2hkR1ZVMG5OcmthT1NyWVZOS3dMS0hhZFJzNnZBbVEtZFE4?oc=5"
+        },
+        {
+          "title_zh": "高盛称已看到 AI 取代美国就业的初步迹象",
+          "title_en": "Goldman Sachs sees first signs of AI taking American jobs",
+          "body_zh": "高盛表示，已出现 AI 开始替代美国部分岗位的早期迹象。该行没有给出具体行业和岗位数量，相关判断仍属初步观察。",
+          "body_en": "Goldman Sachs says it is seeing the first signs of AI displacing some American jobs. The bank did not specify which sectors or how many roles, and the assessment remains preliminary.",
+          "ref": 93,
+          "source": "Google AI 检索",
+          "tag": "就业",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkJUdWxiYVRHdnBJd1RsRGVJZDZ2ZlV0aEw5Y0FITzNxU2xYakdIZGZvaEVPS1lHTV9PZnRHQ3RGRGVZampsaDBLNVVRcUtTN1ZmR2prQ2Rzc1pzVGZaTkNUaWU1V1JuSFNkUS1jVVRZS0wzaGplbEViNFNhcU5ycHZ2czVZeE5YMFZsdnlXWUhQbUd2MmhlT2Q1b1hhQktVU2ZHRkRvM0c5RW1vMlJKZUM4TFNCNzAzZm5QcWk1cDA?oc=5"
+        },
+        {
+          "title_zh": "欧盟 AI 脱衣禁令生效，最高罚 3500 万欧元或营业额 7%",
+          "title_en": "EU's AI nudify ban takes effect, with fines up to €35M or 7% of revenue",
+          "body_zh": "欧盟《人工智能法案》中针对 AI 脱衣应用的禁令于 12 月 2 日正式施行，违规者最高面临 3500 万欧元或全球年营业额 7% 的罚款。禁令同时覆盖利用 AI 生成或操纵儿童性虐待材料的行为。",
+          "body_en": "The EU AI Act's ban on AI 'nudify' apps took effect on December 2, with penalties of up to €35 million or 7% of global annual revenue. The ban also covers AI-generated or manipulated child sexual abuse material.",
+          "ref": 35,
+          "source": "IT之家",
+          "tag": "监管",
+          "url": "https://www.ithome.com/1/036/046.htm"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "乌克兰遭大规模空袭，基辅德国使馆受损，至少 24 死",
+          "title_en": "Massive Russian strikes hit Ukraine, damaging German embassy in Kyiv; at least 24 killed",
+          "body_zh": "乌克兰官员称，俄罗斯对乌克兰多地发动无人机和导弹袭击，基辅的德国大使馆建筑受损，全国至少 24 人死亡。泽连斯基称这是「蓄意、无耻且卑劣的俄罗斯恐怖行为」。",
+          "body_en": "Russian drone and missile attacks across Ukraine damaged the German embassy in Kyiv and killed at least 24 people nationwide, Ukrainian officials said. President Volodymyr Zelensky called the strikes 'absolutely deliberate, brazen and vile Russian terror.'",
+          "ref": 45,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "鲁比奥警告乌克兰战争有向邻国蔓延风险",
+          "title_en": "Rubio warns Ukraine war risks spreading to other countries",
+          "body_zh": "美国国务卿鲁比奥在布鲁塞尔北约峰会上警告，乌克兰战争存在向其他欧洲国家「转移」的风险，危险「难以想象」。北约方面同日表示，成员国在是否击落乌克兰上空俄罗斯导弹的问题上「没有共识」。",
+          "body_en": "US Secretary of State Marco Rubio warned at a NATO summit in Brussels that the Ukraine war risks 'metastasizing' into other European countries, with 'unimaginable' dangers. NATO said the same day there was 'no consensus' among members on shooting down Russian missiles over Ukraine.",
+          "ref": 44,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "巴菲特去世，享年 96 岁，奥巴马与克林顿致哀",
+          "title_en": "Warren Buffett dies at 96; Obama and Clinton lead tributes",
+          "body_zh": "伯克希尔·哈撒韦 CEO 沃伦·巴菲特去世，享年 96 岁，福布斯称其为全球第七大富豪。他此前承诺将 99% 以上财富捐给慈善事业，苹果官网首页也以致敬方式纪念他。",
+          "body_en": "Berkshire Hathaway CEO Warren Buffett has died at 96; Forbes ranked him the world's seventh-richest person. He had pledged to give more than 99% of his wealth to philanthropy, and Apple honored him on its homepage.",
+          "ref": 56,
+          "source": "BBC Business",
+          "tag": "人物",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "金正恩对中国进行国事访问，与习近平会晤，北京以 21 响礼炮等最高规格接待。",
+    "印度议会通过选区重划与扩员方案，为女性保留三分之一席位，被指为莫迪 2029 年选战铺路。",
+    "国际象棋世界冠军赛第 7 局，古克什与辛达罗夫激战成和，辛达罗夫以 4.5 比 2.5 领先。"
+  ],
+  "quick_en": [
+    "Kim Jong Un made a state visit to China and met Xi Jinping, with Beijing rolling out a 21-gun salute and full state honors.",
+    "India's parliament passed a delimitation and expansion plan reserving one-third of seats for women, seen as paving the way for Modi's 2029 campaign.",
+    "In Game 7 of the world chess championship, Gukesh Dommaraju and Javokhir Sindarov drew a thriller; Sindarov leads 4.5-2.5 at the halfway point."
+  ]
+}
