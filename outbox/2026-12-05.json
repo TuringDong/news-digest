@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-05",
+  "subject": "AI 与科技日报 2026-12-05 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-04 00:00 → 2026-12-05 07:45 (UTC+8)",
+  "headline_zh": "台积电亚利桑那再投千亿；英伟达黄仁勋国会作证惹麻烦；俄罗斯核武中心爆炸5死",
+  "headline_en": "TSMC adds $100B in Arizona, Nvidia's Huang draws heat in Congress, and a deadly blast at Russia's nuclear arms research center.",
+  "sections": [
+    {
+      "title_zh": "AI 与芯片",
+      "title_en": "AI & Chips",
+      "items": [
+        {
+          "title_zh": "台积电亚利桑那第五厂动工，再投千亿美元",
+          "title_en": "TSMC breaks ground on fifth Arizona plant, adds $100B",
+          "body_zh": "台积电周五在亚利桑那州为第五座晶圆厂举行动工仪式，并宣布追加 1000 亿美元投资。特朗普与库克、苏姿丰、陈福阳、安蒙等科技高管到场。这意味着美国本土先进制程产能继续加码，但成本与人力仍是长期考验。",
+          "body_en": "TSMC broke ground on its fifth Arizona fab on Friday and said it will pour another $100 billion into the site. President Trump joined Tim Cook, Lisa Su, Hock Tan and Cristiano Amon at the event. The move deepens US advanced-chip capacity, though cost and staffing remain open questions.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "硬件",
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+        },
+        {
+          "title_zh": "黄仁勋国会作证，反而把英伟达的麻烦闹大",
+          "title_en": "Jensen Huang's Senate testimony makes Nvidia's mess bigger",
+          "body_zh": "英伟达 CEO 黄仁勋本周赴国会就芯片走私指控作证，但多家媒体复盘称其表现适得其反。特朗普次日公开为黄辩护，称芯片是「世界上最强大的武器」，并说黄「必须受到保护」。事件已从公司合规问题升级为华盛顿的政治议题。",
+          "body_en": "Nvidia CEO Jensen Huang went to Capitol Hill this week to push back on chip-smuggling allegations, but reviews of his testimony suggest it backfired. Trump defended him the next day, calling chips \"the most powerful weapon in the world\" and saying Huang \"must be protected.\" What began as a compliance story is now a Washington political fight.",
+          "ref": 11,
+          "source": "TechCrunch",
+          "tag": "地缘",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+        },
+        {
+          "title_zh": "OpenAI 上市前改考核：收入取代用户数",
+          "title_en": "OpenAI shifts North Star metric to revenue ahead of IPO",
+          "body_zh": "OpenAI 总裁布罗克曼 12 月 3 日向员工发备忘录，称公司将在 IPO 前把「时间折现收入」作为北极星指标，不再以用户数量为最重要考核。此前 WSJ 报道称 OpenAI 年底冲收入未达内部目标。",
+          "body_en": "OpenAI president Greg Brockman told staff in a Dec. 3 memo that the company will make \"time-discounted revenue\" its North Star metric ahead of an IPO, dropping user counts as the top measure. The WSJ had reported OpenAI was trailing internal revenue targets in its year-end push.",
+          "ref": 33,
+          "source": "IT之家",
+          "tag": "市场",
+          "url": "https://www.ithome.com/1/037/328.htm"
+        },
+        {
+          "title_zh": "OpenAI 被指限制独立评估方，Apollo 高管公开抱怨",
+          "title_en": "OpenAI accused of restricting independent evaluators",
+          "body_zh": "Apollo Research 一位高管称，OpenAI 允许外部评估者入驻实验室的试点项目已出现摩擦，评估方受到限制。这发生在 OpenAI 筹备上市、安全审查受关注的节点上。",
+          "body_en": "An Apollo Research executive says OpenAI's pilot for hosting independent evaluators is already running into complaints about restrictions. The friction comes as OpenAI prepares for an IPO and faces closer scrutiny of its safety practices.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        },
+        {
+          "title_zh": "Chrome 明年 3 月起不再信任部分 HTTPS 证书",
+          "title_en": "Chrome to stop trusting some HTTPS certificates in March",
+          "body_zh": "谷歌突然加速推进后量子 HTTPS，Chrome 将于明年 3 月停止信任一批常用证书。网站运营方需要提前更换证书链，否则用户会看到安全警告。",
+          "body_en": "Google is suddenly accelerating post-quantum HTTPS: Chrome will stop trusting a set of widely used certificates in March. Site operators need to swap certificate chains beforehand or visitors will hit security warnings.",
+          "ref": 22,
+          "source": "Ars Technica",
+          "tag": "安全",
+          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+        },
+        {
+          "title_zh": "加州新规：2027 年起可要求转人工客服，15 分钟内响应",
+          "title_en": "California: from 2027, customers can demand a human within 15 minutes",
+          "body_zh": "加州通过规定，大型企业从 2027 年起必须应客户要求提供真人客服，15 分钟内接通或安排回电。这是对聊天机器人替代人工客服浪潮的直接回应。",
+          "body_en": "California will require large companies to offer a real human agent on request starting in 2027, within 15 minutes or by scheduled callback. It's a direct response to the wave of chatbots replacing human support.",
+          "ref": 18,
+          "source": "Ars Technica",
+          "tag": "政策",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "俄罗斯核武研发中心爆炸，5 人死亡",
+          "title_en": "Blast at Russia's nuclear arms research center kills 5",
+          "body_zh": "俄罗斯主要核武器研发机构发生爆炸，造成 5 人死亡，应急部门称没有辐射泄漏威胁。该设施是俄核武研发核心，事件细节尚待确认。",
+          "body_en": "An explosion at Russia's main nuclear weapons research facility killed five people, emergency officials said, adding there was no radiation threat. The site is central to Russia's nuclear arms program; details are still emerging.",
+          "ref": 44,
+          "source": "BBC World",
+          "tag": "事故",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "美国 11 月非农意外减少 6000 人，远逊预期",
+          "title_en": "US payrolls unexpectedly fall 6,000 in November",
+          "body_zh": "美国 11 月非农就业减少 6000 人，经济学家原本预期增加 9 万人。数据赶在美联储利率决议前公布，加大政策不确定性。",
+          "body_en": "US employers cut 6,000 jobs in November, against expectations of a 90,000 gain. The surprise drop lands just before the Fed's rate decision, adding to policy uncertainty.",
+          "ref": 55,
+          "source": "BBC Business",
+          "tag": "宏观",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "英伟达股价下挫，美股因 AI 担忧走低",
+          "title_en": "Nvidia shares tumble as AI worries drag US markets",
+          "body_zh": "受芯片走私调查、AI 估值担忧等多重因素影响，英伟达股价下跌，拖累美股主要指数。市场正在重新评估 AI 交易的持续性。",
+          "body_en": "Nvidia shares fell and dragged broader US indexes lower, weighed down by the chip-smuggling probe and concerns about AI valuations. Investors are reassessing how durable the AI trade really is.",
+          "ref": 49,
+          "source": "BBC World",
+          "tag": "市场",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "纳斯达克等五家美股交易所本周日启动全天候交易",
+          "title_en": "Nasdaq and four other US exchanges to launch overnight trading Sunday",
+          "body_zh": "包括纳斯达克在内的五家美国股票交易所将从本周日开始提供 24 小时交易。这改变了美股的传统交易时段，对亚洲投资者影响直接。",
+          "body_en": "Five US stock exchanges, including Nasdaq, will begin round-the-clock trading this Sunday. It reshapes the traditional US trading day and matters directly to Asian investors.",
+          "ref": 56,
+          "source": "BBC Business",
+          "tag": "市场",
+          "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "博尔顿因不当处理涉密材料被判 6 个月监禁。",
+    "委内瑞拉反对派人物冈萨雷斯流亡两年后回国。",
+    "俄罗斯称乌克兰战场 11 月损失 6.8 万士兵，仅换取 20 平方公里土地。"
+  ],
+  "quick_en": [
+    "John Bolton sentenced to six months for mishandling classified material.",
+    "Venezuelan opposition figure Edmundo González returns after two years in exile.",
+    "Russia reportedly lost 68,000 soldiers in November for just 20 sq km of Ukrainian territory."
+  ]
+}
