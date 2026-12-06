@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-06",
+  "subject": "AI 与科技日报 2026-12-06 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-05 00:00 → 2026-12-06 07:45 (UTC+8)",
+  "headline_zh": "OpenAI与Anthropic称发现互联网加密弱点；英伟达CEO国会作证屡称不记得；中国测试新型太空武器",
+  "headline_en": "OpenAI and Anthropic flag crypto weaknesses; Nvidia's Huang grilled in Congress; China tests a new kind of space weapon",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "OpenAI与Anthropic称发现互联网加密弱点",
+          "title_en": "OpenAI and Anthropic say they found weaknesses in internet cryptography",
+          "body_zh": "两家公司发布联合声明，称各自独立发现了支撑互联网安全的密码学弱点，问题出在当前加密体系的数学基础上。它们表示已第一时间向美国政府及相关部门披露，并称这些弱点“不构成直接威胁”。",
+          "body_en": "OpenAI and Anthropic issued a joint statement saying they had separately identified weaknesses in the cryptography underpinning internet security, flaws baked into the mathematics of current systems. They said they disclosed the findings to the US government immediately and called them 'not an immediate threat.'",
+          "ref": 7,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "title_zh": "英伟达CEO国会作证：138次“不记得”",
+          "title_en": "Nvidia CEO tells Congress 'I do not recall' 138 times",
+          "body_zh": "黄仁勋在闭门国会听证中反复以“我不记得”作答，据TechCrunch统计共说了138次，另有122次“我不知道”。特朗普次日公开为黄仁勋辩护，称芯片是“世界上最强大的武器”，黄仁勋必须受到保护。",
+          "body_en": "Jensen Huang said 'I do not recall' 138 times and 'I don't know' 122 times during closed-door congressional testimony, according to TechCrunch. Trump defended Huang the next day, calling chips 'the most powerful weapon in the world' and saying the Nvidia CEO must be protected.",
+          "ref": 10,
+          "source": "TechCrunch",
+          "tag": "政策",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        },
+        {
+          "title_zh": "OpenAI宣称证伪四维光滑庞加莱猜想",
+          "title_en": "OpenAI claims to disprove the smooth four-dimensional Poincaré conjecture",
+          "body_zh": "据量子位报道，OpenAI宣称在四维光滑庞加莱猜想上取得证伪结果。该猜想是拓扑学领域的长期难题，若结论成立，将是AI参与基础数学研究的标志性事件，具体细节尚待学界验证。",
+          "body_en": "OpenAI claims to have disproved the smooth four-dimensional Poincaré conjecture, according to QbitAI. The conjecture is a long-standing problem in topology; if the result holds, it would mark a landmark case of AI contributing to pure mathematics. The details await peer scrutiny.",
+          "ref": 26,
+          "source": "量子位",
+          "tag": "研究",
+          "url": "https://www.qbitai.com/2026/12/515507.html"
+        },
+        {
+          "title_zh": "Claude预训练loss曲线公开，算力消耗低于预期",
+          "title_en": "Anthropic publishes Claude pretraining loss curve, showing lower compute use than expected",
+          "body_zh": "据量子位报道，Anthropic公开了Claude的预训练loss曲线，显示其烧掉的算力远低于外界预期。这一披露为外界观察大模型训练效率提供了少见的一手数据。",
+          "body_en": "Anthropic has published Claude's pretraining loss curve, which shows the model consumed far less compute than outsiders had assumed, QbitAI reported. The disclosure offers a rare first-hand look at large-model training efficiency.",
+          "ref": 24,
+          "source": "量子位",
+          "tag": "研究",
+          "url": "https://www.qbitai.com/2026/12/515539.html"
+        },
+        {
+          "title_zh": "奥数金牌进入15B模型时代，手机可跑",
+          "title_en": "Math-olympiad gold level reached by a 15B open model that runs on a phone",
+          "body_zh": "据量子位报道，一款国产开源模型以15B参数量达到奥数金牌水平，并可在手机上运行。若评测属实，意味着高难度数学推理正从超大模型下放到端侧。",
+          "body_en": "A Chinese open-source model with 15 billion parameters has reached math-olympiad gold-medal level and can run on a phone, according to QbitAI. If the benchmark holds, it means high-end math reasoning is moving from giant models to on-device ones.",
+          "ref": 27,
+          "source": "量子位",
+          "tag": "模型",
+          "url": "https://www.qbitai.com/2026/12/515458.html"
+        },
+        {
+          "title_zh": "YouTube停止向“全AI”曲目支付订阅分成",
+          "title_en": "YouTube cuts 'fully AI' tracks out of subscription payouts",
+          "body_zh": "YouTube宣布，完全由AI生成的曲目将不再参与订阅收入分成，但并未下架或完全取消其变现资格。这是平台在AI音乐泛滥后首次明确划出分成边界。",
+          "body_en": "YouTube said fully AI-generated tracks will no longer share in subscription revenue, though it stopped short of removing them or fully demonetizing them. It is the platform's first clear line on payouts as AI music floods in.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "平台",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "美方称中国测试新型太空武器",
+          "title_en": "US official says China tested a new kind of space weapon",
+          "body_zh": "一名美国官员称，中国军方进行了他国尚未做过的新型太空武器试验，并称“中国似乎做了美国没有做过的事”。具体武器类型与试验时间未在报道中详述，中方尚未回应。",
+          "body_en": "A US official said China's military conducted a first-of-its-kind test of a new space weapon, saying 'China appears to have done something the United States has not done.' The weapon type and timing were not detailed, and Beijing has not responded.",
+          "ref": 18,
+          "source": "Ars Technica",
+          "tag": "地缘",
+          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+        },
+        {
+          "title_zh": "巴基斯坦一矿场遭袭，8人死亡含3名外国人",
+          "title_en": "Gunmen kill eight, including three foreigners, at Pakistan mine",
+          "body_zh": "武装分子袭击了俾路支省Reko Diq铜金矿项目，造成至少8人死亡，其中包括3名外国公民，另有数十人被扣为人质。该矿是巴基斯坦最大的外资矿业项目之一。",
+          "body_en": "Gunmen attacked the Reko Diq copper and gold project in Balochistan, killing at least eight people including three foreign nationals and taking dozens hostage. The mine is one of Pakistan's largest foreign-invested resource projects.",
+          "ref": 42,
+          "source": "BBC World",
+          "tag": "安全",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "沈海高速隧道起火致26死，客车司机被拘",
+          "title_en": "Tunnel fire on Shenhai expressway kills 26; bus driver arrested",
+          "body_zh": "沈海高速福建福鼎段隧道内一辆半挂货车起火，造成一辆客车上的26人死亡，客车司机已被拘留。据报道，遇难者多为从山东返乡的福建籍务工人员。",
+          "body_en": "A semi-trailer caught fire inside a tunnel on the Shenhai expressway in Fuding, Fujian, killing 26 people on a passenger bus; the bus driver has been detained. Reports say most victims were Fujian migrant workers returning home from Shandong.",
+          "ref": 82,
+          "source": "Google News World",
+          "tag": "事故",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5"
+        }
+      ]
+    },
+    {
+      "title_zh": "体育与娱乐",
+      "title_en": "Sports & Culture",
+      "items": [
+        {
+          "title_zh": "斯诺克英锦赛决赛：特鲁姆普对阵吴宜泽",
+          "title_en": "UK Championship final: Trump faces China's Wu Yize",
+          "body_zh": "前世界第一特鲁姆普将在约克巴比肯中心与中国现任世界冠军吴宜泽争夺英锦赛冠军。这是中国选手再次站上三大赛决赛舞台。",
+          "body_en": "Former world No. 1 Judd Trump will face China's reigning world champion Wu Yize in the UK Championship final at York Barbican. It puts a Chinese player in a Triple Crown final once again.",
+          "ref": 55,
+          "source": "BBC Sport",
+          "tag": "体育",
+          "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "曼联球迷抗议致开球推迟95分钟，球队3-1胜考文垂",
+          "title_en": "Man Utd fan protest delays kickoff 95 minutes; team beats Coventry 3-1",
+          "body_zh": "曼联球员因球迷抗议被困大巴约三个半小时，对阵考文垂的英超比赛开球推迟95分钟，比赛一度面临取消。曼联最终3-1取胜，这是球队自8月以来首场英超胜利。",
+          "body_en": "Manchester United players were stuck on buses for about three and a half hours during a fan protest, delaying kickoff against Coventry by 95 minutes and nearly forcing cancellation. United won 3-1, their first Premier League victory since August.",
+          "ref": 57,
+          "source": "BBC Sport",
+          "tag": "体育",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "美国军方以枪决方式处决胡德堡枪击案凶手，为1961年以来首次军事处决。",
+    "俄罗斯萨罗夫核研究中心发生爆炸，至少5人死亡，原因尚待确认。",
+    "加州规定2027年起大企业须应客户要求15分钟内转接人工客服。"
+  ],
+  "quick_en": [
+    "The US military executed the Fort Hood attacker by firing squad, its first military execution since 1961.",
+    "An explosion at Russia's Sarov nuclear research center killed at least five; the cause remains unconfirmed.",
+    "California will require large companies to offer a human agent within 15 minutes on request starting in 2027."
+  ]
+}
