@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-10",
+  "subject": "AI 与科技日报 2026-12-10 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-09 00:00 → 2026-12-10 07:45 (UTC+8)",
+  "headline_zh": "英伟达CEO年薪降至1美元；博通联手五家AI巨头自研芯片；以色列反对派将组阁",
+  "headline_en": "Nvidia cuts CEO pay to $1, Broadcom teams with five AI labs on custom chips, and Israel's Eisenkot moves to oust Netanyahu.",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "英伟达将黄仁勋年薪降至1美元",
+          "title_en": "Nvidia cuts Jensen Huang's salary to $1",
+          "body_zh": "英伟达在周三收盘后提交的8-K文件中宣布，将CEO黄仁勋的年薪降至1美元，直至本财年结束。此前黄仁勋经历辞职风波后回归，公司还面临与中国芯片走私案相关的调查。",
+          "body_en": "Nvidia said in an 8-K filing after Wednesday's close that CEO Jensen Huang's salary will be cut to $1 through the end of the fiscal year. The move follows Huang's return after a resignation episode and comes amid investigations tied to an alleged China chip-smuggling case.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "公司",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+        },
+        {
+          "title_zh": "博通与5家AI巨头合作定制XPU芯片",
+          "title_en": "Broadcom partners with five AI labs on custom XPU chips",
+          "body_zh": "博通在财报电话会上披露，正与5家前沿大模型开发商共同制定自研XPU芯片路线图，产品计划2029年及以后部署。CEO称预计2027财年向四家客户大批量出货，以降低对英伟达的依赖。",
+          "body_en": "Broadcom disclosed on its earnings call that it is working with five frontier model developers on custom XPU chip roadmaps, with products slated for 2029 and beyond. Its CEO said the company expects to ship in volume to four customers in fiscal 2027, reducing reliance on Nvidia.",
+          "ref": 33,
+          "source": "IT之家",
+          "tag": "硬件",
+          "url": "https://www.ithome.com/1/039/586.htm"
+        },
+        {
+          "title_zh": "ChatGPT连续两年登顶美区App Store免费榜",
+          "title_en": "ChatGPT tops US App Store free chart for second year",
+          "body_zh": "苹果12月9日发布2026年美国区App Store年度榜单，ChatGPT在免费iPhone应用中排名第一，连续第二年登顶。Google Gemini从去年第10跃升至第2，TikTok升至第3。",
+          "body_en": "Apple's 2026 US App Store year-end charts, released Dec. 9, put ChatGPT first among free iPhone apps for the second straight year. Google Gemini jumped from 10th to 2nd, while TikTok rose to 3rd.",
+          "ref": 32,
+          "source": "IT之家",
+          "tag": "应用",
+          "url": "https://www.ithome.com/1/039/587.htm"
+        },
+        {
+          "title_zh": "OpenAI为ChatGPT增加暴力风险对话干预",
+          "title_en": "OpenAI adds interventions for violent-risk ChatGPT chats",
+          "body_zh": "OpenAI称ChatGPT将对表现出“持续且令人担忧的暴力兴趣”的对话进行干预，包括自动警告、终止对话和暂停账户访问。测试中启用保护的账户发送消息量减少了43%。",
+          "body_en": "OpenAI said ChatGPT will now intervene in conversations showing a persistent and concerning interest in violence, with automated warnings, ending chats and pausing account access. In testing, accounts with the protections sent 43% fewer messages.",
+          "ref": 13,
+          "source": "The Verge",
+          "tag": "安全",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        },
+        {
+          "title_zh": "AI制药公司Valkai估值达15亿美元",
+          "title_en": "AI drug discovery startup Valkai valued at $1.5B",
+          "body_zh": "由29岁的Vignesh Rajendran创办的Valkai周三宣布完成B轮融资，公司估值15亿美元，成立不到两年。投资方包括红杉、Index和a16z。",
+          "body_en": "Valkai, founded less than two years ago by 29-year-old Vignesh Rajendran, announced a Series B on Wednesday valuing it at $1.5 billion. Investors include Sequoia, Index and a16z.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "融资",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+        },
+        {
+          "title_zh": "参议员霍利提出数据中心暂停令法案",
+          "title_en": "Senator Hawley introduces data center moratorium bill",
+          "body_zh": "共和党参议员乔什·霍利提出全国性AI数据中心暂停令法案，成为首位提出此类法案的共和党人。中期选举显示数据中心在选民中不受欢迎，议员面临更大压力。",
+          "body_en": "Republican Senator Josh Hawley introduced a nationwide moratorium bill on AI data centers, the first from a Republican. The midterms showed data centers are unpopular with voters, putting pressure on lawmakers.",
+          "ref": 12,
+          "source": "TechCrunch",
+          "tag": "政策",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "以色列艾森科特与极端正统派政党签约组阁",
+          "title_en": "Israel's Eisenkot seals coalition deal with ultra-Orthodox party",
+          "body_zh": "以色列反对派领袖艾森科特与极端正统派政党签署联合执政协议，为周四议会信任投票推翻内塔尼亚胡铺路。他需要简单多数即可成功组阁。",
+          "body_en": "Israeli opposition leader Gadi Eisenkot signed a coalition deal with an ultra-Orthodox party, paving the way for a confidence vote on Thursday to oust Benjamin Netanyahu. He needs a simple majority to form a government.",
+          "ref": 45,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "美联储加息并暗示2027年继续收紧",
+          "title_en": "Fed hikes rates, signals more tightening in 2027",
+          "body_zh": "美联储宣布加息，并暗示2027年可能进一步加息。此前特朗普称高利率“非常不公平”，认为低利率有助于政府偿债。",
+          "body_en": "The Federal Reserve raised interest rates and signaled further hikes are likely in 2027. The move follows Trump's criticism that higher rates are 'very unfair' and his argument that lower rates would help the government pay down debt.",
+          "ref": 47,
+          "source": "BBC World",
+          "tag": "宏观",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "乌克兰袭击俄塔甘罗格致8死",
+          "title_en": "Ukrainian strike on Taganrog kills eight",
+          "body_zh": "乌克兰对俄罗斯港口城市塔甘罗格发动“重大”空袭，当地官员称造成8人死亡、77人受伤。据报袭击目标包括一处无人机工厂。",
+          "body_en": "Ukraine launched a 'major' air strike on the Russian port city of Taganrog, killing eight and injuring 77, local officials said. Reports say the target included a drone factory.",
+          "ref": 88,
+          "source": "Google News World",
+          "tag": "冲突",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWm16OFRPclloYy1VQnJnbjh4QVl0YldndTlnYVV5LUZrTWFxUEliMzVaT3hRZ2xfNjBKejkwOF9nN1ptNzMwOFVLcTM3MnpVOHlEUG9yWFNHSkQ4LTgyX3Fxd0dZNGQ3QXlYdnpocEVGVk5OX0xJZHpORHA4UFNYaVpYVTVLNGxfTng2cXdDdC1MRkdudWctRjFZalFMaVdLcHpnZUpfM3M1VURqakFySlF4ZkNfbmVV?oc=5"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "NASA火星奥德赛号轨道器在运行25年后燃料耗尽，任务结束。",
+    "美国最高法院大法官对特朗普政府“第三国”遣返程序持怀疑态度。",
+    "戴安娜王妃的“复仇裙”在纽约拍卖会上以580万美元成交，创下纪录。"
+  ],
+  "quick_en": [
+    "NASA's Mars Odyssey orbiter has run out of fuel after 25 years, ending its mission.",
+    "Supreme Court justices appeared skeptical of the Trump administration's 'third country' deportation process.",
+    "Princess Diana's 'revenge dress' sold for $5.8 million at a New York auction, setting a record."
+  ]
+}
