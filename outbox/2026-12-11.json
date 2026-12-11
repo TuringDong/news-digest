@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-11",
+  "subject": "AI 与科技日报 2026-12-11 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-10 00:00 → 2026-12-11 07:45 (UTC+8)",
+  "headline_zh": "内塔尼亚胡下台、黄仁勋自降年薪1美元、英伟达芯片走私合规新政",
+  "headline_en": "Netanyahu ousted, Jensen Huang takes $1 salary, Nvidia tightens chip-smuggling controls",
+  "sections": [
+    {
+      "title_zh": "AI 与芯片",
+      "title_en": "AI & Chips",
+      "items": [
+        {
+          "title_zh": "黄仁勋年薪降至1美元，英伟达推芯片合规新政",
+          "title_en": "Nvidia cuts Huang's pay to $1, unveils chip compliance overhaul",
+          "body_zh": "英伟达将CEO黄仁勋年薪降至1美元并停发奖金，同时他本月第三次赴国会作证，承诺对供应给区域云厂商的系统「保留所有权」以堵住芯片走私。此前他承认公司AI芯片被走私进中国，引发国家安全担忧。",
+          "body_en": "Nvidia slashed CEO Jensen Huang's salary to $1 and suspended his bonus, while Huang testified to Congress for the third time this month. He pledged the company will \"retain ownership\" of systems supplied to regional cloud providers to curb chip smuggling, after admitting its AI chips were diverted into China.",
+          "ref": 58,
+          "source": "BBC Business",
+          "tag": "芯片",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "谷歌工程师因「AI 发展鲁莽」公开辞职",
+          "title_en": "Google engineer resigns over 'reckless pace of AI development'",
+          "body_zh": "在谷歌工作14年的工程师Jeff Klingner公开辞职，抗议公司背弃不造AI武器的立场，并批评其AI开发节奏鲁莽。这是大厂内部对AI军事化与安全治理不满的又一次公开化。",
+          "body_en": "Jeff Klingner, a 14-year Google veteran, publicly resigned over the company's break with its stance on building AI weapons and what he called its \"reckless pace of AI development\" — another sign of internal dissent over AI militarization and safety governance.",
+          "ref": 12,
+          "source": "TechCrunch",
+          "tag": "AI治理",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+        },
+        {
+          "title_zh": "OpenAI 扩招 IPO 团队，岗位最高年薪32.5万美元",
+          "title_en": "OpenAI builds IPO team with roles paying up to $325K",
+          "body_zh": "OpenAI 发布两个投资者关系岗位，基本薪酬最高32.5万美元外加股权，为2027年上市铺路。公司需在对手强劲、现金消耗巨大的情况下说服投资者认可其财务实力。",
+          "body_en": "OpenAI posted two investor-relations roles paying up to $325,000 in base salary plus equity, laying groundwork for a 2027 IPO. It must convince investors of its financial strength amid strong rivals and heavy cash burn.",
+          "ref": 31,
+          "source": "IT之家",
+          "tag": "市场",
+          "url": "https://www.ithome.com/1/040/211.htm"
+        },
+        {
+          "title_zh": "谷歌发布两款 Gemini 转录模型，可处理8小时录音",
+          "title_en": "Google launches two Gemini transcription models",
+          "body_zh": "Gemini Transcribe Live 1 主打实时转写，能应付嘈杂电话音质；Gemini Transcribe 1 可处理长达8小时录音并为每个词加时间戳。两款模型已通过 Gemini API 和 AI Studio 开放。",
+          "body_en": "Gemini Transcribe Live 1 targets real-time transcription even on noisy calls, while Gemini Transcribe 1 handles recordings up to eight hours and timestamps every word. Both are available via the Gemini API and AI Studio.",
+          "ref": 35,
+          "source": "IT之家",
+          "tag": "模型",
+          "url": "https://www.ithome.com/1/040/207.htm"
+        },
+        {
+          "title_zh": "美国众议院两党提案：开源平台须登记中国AI工具用户",
+          "title_en": "Bipartisan bill would require open-source platforms to register users of Chinese AI tools",
+          "body_zh": "美国众议院两党议员提出新法案，要求开源平台对使用中国开发人工智能工具的用户进行登记注册。若通过，将给开源社区和跨境AI使用带来新的合规负担。",
+          "body_en": "A bipartisan group of US House lawmakers introduced a bill requiring open-source platforms to register users of Chinese-developed AI tools. If passed, it would add compliance burdens for open-source communities and cross-border AI use.",
+          "ref": 41,
+          "source": "Google AI 中文检索",
+          "tag": "政策",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFhJVFlWLXEzQjlsbWJtNzRGZndLZlBkQm5UTDhKaXpWUWdDZFhBcEkwSTNQVkQzaDNfdmRUenFkSnMyOUdKRFBPQ1p0UjdubnF2WUhXTGVWbUJWeHBWbjRjNVFqaFREcWowVTh4SGx2Smx6eGNBVkZPNDdmYmpOUzE0em9rOEtQVkV3bjdLS0NSRmV4V2hFMkVGTDFTejVTSkHSAaQBQVVfeXFMT2J2N19sRFhRVGZ4YkF5RkZVR0pNaXNnbDFXOXNTeEZIeG5YQ21EOWxzYXY0V3VjeGFXcXNneTE2ZDhobVlpSTd0Yzk3SUFvR1dqNDlwODNMSjFjSXdLVnV2ZWdRNVpLSElDTDJPSGdEMGdYb1hheDJoaGs3RE41NTJUdWxWajdTNXkyLTc0YV85bUsxZ01EUW5FOEg5bVlsZmw1UUo?oc=5"
+        },
+        {
+          "title_zh": "Runlayer 一周内完成9000万美元融资",
+          "title_en": "Runlayer raises $90M in under a week",
+          "body_zh": "Runlayer 从 Iconiq、萨提亚·纳德拉和穆斯塔法·苏莱曼处拿到9000万美元预防性融资，一年内第三轮，累计融资1.32亿美元。",
+          "body_en": "Runlayer nabbed a $90 million preemptive round from Iconiq, Satya Nadella and Mustafa Suleyman — its third round in a year, bringing total funding to $132 million.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "融资",
+          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+        }
+      ]
+    },
+    {
+      "title_zh": "安全与监管",
+      "title_en": "Security & Regulation",
+      "items": [
+        {
+          "title_zh": "Windows 严重漏洞遭大规模利用，数千机构中招",
+          "title_en": "Critical Windows flaw under mass exploitation",
+          "body_zh": "代号 NemesIIS 的漏洞利用已被数十个攻击团伙用于攻击数千家组织，许多受害者可能尚不知情。安全团队需尽快排查补丁状态。",
+          "body_en": "Exploits dubbed NemesIIS are being used by dozens of adversary groups against thousands of organizations, many of which may not know they were hit. Security teams should urgently check patch status.",
+          "ref": 19,
+          "source": "Ars Technica",
+          "tag": "安全",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+        },
+        {
+          "title_zh": "Rocket Money 付2750万美元和解 FTC 指控",
+          "title_en": "Rocket Money to pay $27.5M to settle FTC claims",
+          "body_zh": "这款帮用户取消订阅的应用被指让用户最多点15个页面才能取消自家订阅，如今以2750万美元与FTC和解。订阅制「暗黑模式」正成为监管重点。",
+          "body_en": "The subscription-canceling app allegedly forced users through as many as 15 screens to cancel its own service; it will pay $27.5 million to settle FTC claims. Subscription \"dark patterns\" are becoming a regulatory target.",
+          "ref": 10,
+          "source": "TechCrunch",
+          "tag": "监管",
+          "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "以色列变天：埃森科特就任总理，内塔尼亚胡下台",
+          "title_en": "Israel's government changes hands as Eisenkot ousts Netanyahu",
+          "body_zh": "以色列议会通过对新政府的信任投票，前军方总参谋长加迪·埃森科特出任总理，终结内塔尼亚胡以色列史上最长任期。埃森科特承诺「改变国家方向」，扩大以军征兵规模并设立10月7日事件国家调查委员会。",
+          "body_en": "Israel's parliament approved a new government led by former military chief Gadi Eisenkot, ending Benjamin Netanyahu's tenure as the country's longest-serving prime minister. Eisenkot vowed to \"change the course\" of the country, expand military conscription and set up a state inquiry into the October 7 attacks.",
+          "ref": 44,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "乌克兰袭击俄塔甘罗格致14死；俄导弹袭基辅",
+          "title_en": "Ukrainian strike kills 14 in Taganrog; Russian missiles hit Kyiv",
+          "body_zh": "乌方对俄罗斯塔甘罗格的袭击造成14人死亡、9人失踪；同日俄军弹道导弹袭击基辅，关键基础设施据报受损，至少3人受伤。双方在冬季前线的远程打击明显升级。",
+          "body_en": "A Ukrainian strike on the Russian city of Taganrog killed 14 people, with nine still missing, local authorities said. Russian ballistic missiles hit Kyiv the same day, reportedly damaging key infrastructure and injuring at least three.",
+          "ref": 46,
+          "source": "BBC World",
+          "tag": "冲突",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "加拿大将建首个对外情报机构",
+          "title_en": "Canada to create its first foreign spy agency",
+          "body_zh": "总理卡尼宣布加拿大将建立首个专职对外情报机构，成为G7中最后一个补上这块短板的国家。此前加拿大一直依赖盟友提供情报，此举发生在与华盛顿关系紧张之际。",
+          "body_en": "Prime Minister Mark Carney said Canada will create its first dedicated foreign intelligence agency, making it the last G7 nation to do so. Canada has long relied on allies for such intelligence, and the move comes amid strains with Washington.",
+          "ref": 89,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEFPZ3dSVl9mcjM5YWZLU2xsM19lWGZoRkJ5WHdTQjQ4VTc3YTdYZlpVeUlicFYtVmJzLUFyVmJ0dmwwdXo4M0RieF80Z3kzLU5hMGFfSWtYT2tGU2gtcENxd3dZdy01SUJacFFRN0VRQUt5Wi1KR3dYdWVELUJIUjhRQWtQNWhFRHZv?oc=5"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "普京年度记者会警告欧洲扩大战争风险，并称将加强加里宁格勒军事部署。",
+    "富里与约书亚称重对峙，富里重17磅并拒绝握手。",
+    "谷歌 Home 的 Gemini 新增「记忆」能力，可记住宠物长相并检索监控画面。"
+  ],
+  "quick_en": [
+    "Putin's year-end press conference warned Europe of wider-war risks and pledged to bolster military assets in Kaliningrad.",
+    "Tyson Fury weighed in 17lb heavier than Anthony Joshua and refused a handshake ahead of their heavyweight showdown.",
+    "Google Home's Gemini gained a \"memory\" feature that can recall pet appearances and search camera footage."
+  ]
+}
