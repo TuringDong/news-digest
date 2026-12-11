@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-12",
+  "subject": "AI 与科技日报 2026-12-12 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-11 00:00 → 2026-12-12 00:27 (UTC+8)",
+  "headline_zh": "英伟达芯片走私听证激怒国会；全球护照系统漏洞泄露政要数据；基辅汽车炸弹炸死乌军高官",
+  "headline_en": "Nvidia smuggling testimony inflames Congress; passport-system flaw exposes world leaders' data; car bomb in Kyiv kills senior Ukrainian officers",
+  "sections": [
+    {
+      "title_zh": "AI 与芯片",
+      "title_en": "AI & Chips",
+      "items": [
+        {
+          "title_zh": "黄仁勋国会作证再遭炮轰，英伟达股价回吐全部涨幅",
+          "title_en": "Jensen Huang grilled again in Congress as Nvidia stock gives back all its gains",
+          "body_zh": "黄仁勋就英伟达 AI 芯片被走私进入中国一事向美国议员作证，共和党众议员 Pat Fallon 会后对记者说“不知道这是犯罪行为还是极其严重的疏忽”。作证前数日他已承认芯片遭走私，引发国家安全担忧；英伟达股价自 11 月 23 日“黄仁勋行情”以来已几乎回吐全部涨幅。",
+          "body_en": "Jensen Huang testified to US lawmakers days after admitting Nvidia's AI chips were smuggled into China, with Rep. Pat Fallon telling reporters he didn't know 'if it's criminal activity or just incredible negligence.' Nvidia's stock has now erased virtually all of the gains from its late-November rally.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "政策",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+        },
+        {
+          "title_zh": "AI“软国有化”撞上安全审查：外籍与私生活成障碍",
+          "title_en": "AI 'soft nationalization' hits security-clearance snag",
+          "body_zh": "美国官员正探讨对前沿 AI 实验室实施“软国有化”，但 TechCrunch 与 Axios 报道称，研究人员的 foreign citizenship、吸毒史和非传统生活方式可能让安全许可审批卡壳。这意味着政府想深度介入 AI 研发，先得解决硅谷人才过不了背景审查的问题。",
+          "body_en": "US officials are exploring a 'soft nationalization' of frontier AI, but foreign citizenship, drug use and unconventional lifestyles could block security clearances for the researchers involved, according to TechCrunch and Axios. The government's push to embed itself in AI development runs straight into Silicon Valley's hiring realities.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "政策",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+        },
+        {
+          "title_zh": "AI 发债潮开始搅动信贷市场",
+          "title_en": "AI debt binge starts to rattle credit markets",
+          "body_zh": "路透报道，AI 相关企业大举发债融资，规模已开始扰动信贷市场。这是 AI 资本开支从股权融资转向债务融资的一个信号，值得留意其外溢风险。",
+          "body_en": "Reuters reports that the wave of debt issuance by AI-related companies is beginning to unsettle credit markets — a sign that the AI capex boom is increasingly financed with borrowed money.",
+          "ref": 85,
+          "source": "Google AI 检索",
+          "tag": "市场",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn?oc=5"
+        },
+        {
+          "title_zh": "Karman 工业转向数据中心冷却，B 轮融资 3.2 亿美元",
+          "title_en": "Karman Industries raises $320M Series B after pivoting to data-center cooling",
+          "body_zh": "这家受 SpaceX 启发的热泵初创公司完成 3.2 亿美元 B 轮融资，业务已转向为数据中心降温。AI 算力扩张带来的散热需求，正在把热泵这类硬件公司推上风口。",
+          "body_en": "The SpaceX-inspired heat-pump startup landed a $320 million Series B after pivoting to data-center cooling, as AI compute demand turns thermal management into a hot hardware bet.",
+          "ref": 7,
+          "source": "TechCrunch",
+          "tag": "硬件",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        },
+        {
+          "title_zh": "AI 正渗入试管婴儿，但效果尚无定论",
+          "title_en": "AI is infiltrating IVF, and we don't know if it helps",
+          "body_zh": "MIT 科技评论报道，AI 工具正被用于转录问诊、分诊和影像分析，也被寄望于提高试管婴儿成功率。但文章指出，目前缺乏证据证明这些应用真的改善了结果。",
+          "body_en": "MIT Technology Review reports that AI tools are being used to transcribe appointments, triage patients and analyze scans, and are being pitched as a way to improve IVF outcomes — though there is little evidence yet that they actually help.",
+          "ref": 25,
+          "source": "MIT Tech Review",
+          "tag": "医疗",
+          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+        },
+        {
+          "title_zh": "HashiCorp 泄露事件 44 小时未更新进展",
+          "title_en": "HashiCorp silent 44 hours after breach",
+          "body_zh": "开发者 Gergely Orosz 在 X 上指出，HashiCorp 自泄露事件曝光以来已 44 小时没有更新说明。对一家基础设施软件公司来说，这种沉默本身就会放大客户的担忧。",
+          "body_en": "Developer Gergely Orosz flagged on X that HashiCorp hasn't updated anyone on its breach in 44 hours — silence that only amplifies customer concern for an infrastructure-software vendor.",
+          "ref": 1,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563"
+        }
+      ]
+    },
+    {
+      "title_zh": "安全与太空",
+      "title_en": "Security & Space",
+      "items": [
+        {
+          "title_zh": "边境系统漏洞泄露全球政要护照数据",
+          "title_en": "Border-system flaws exposed passport data of world leaders",
+          "body_zh": "安全研究员 Eaton Works 披露，全球护照、签证和移民系统的漏洞导致数百万旅客的敏感数据暴露，涉及政府官员、企业高管和名人，据报道包括哈里王子、梅根、比尔·盖茨和萨姆·奥尔特曼。规模之大，使这成为今年最严重的身份数据事件之一。",
+          "body_en": "Security researcher Eaton Works disclosed flaws in global passport, visa and immigration systems that exposed sensitive data on millions of travelers, including government officials, executives and celebrities — reportedly Harry and Meghan, Bill Gates and Sam Altman. It ranks among the year's worst identity-data exposures.",
+          "ref": 20,
+          "source": "Ars Technica",
+          "tag": "安全",
+          "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+        },
+        {
+          "title_zh": "Windows 关键漏洞遭大规模利用，数千机构中招",
+          "title_en": "Critical Windows flaw under mass exploitation",
+          "body_zh": "Ars Technica 报道，一个被称作 NemesIIS 的 Windows 关键漏洞正被多股黑客势力大规模利用，数千家机构已受影响，很多可能还不知情。",
+          "body_en": "A critical Windows vulnerability dubbed NemesIIS is being mass-exploited by multiple adversary groups, with thousands of organizations already hit and many likely unaware, Ars Technica reports.",
+          "ref": 22,
+          "source": "Ars Technica",
+          "tag": "安全",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+        },
+        {
+          "title_zh": "星链不再依赖猎鹰 9，超重火箭运往肯尼迪航天中心",
+          "title_en": "Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+          "body_zh": "Ars Technica 的火箭简报称，星链发射已不再依赖猎鹰 9 火箭，超重助推器正运往肯尼迪航天中心。简报还提到，一个参加明年法国总统选举的政党主张将阿丽亚娜集团国有化。",
+          "body_en": "Ars Technica's Rocket Report says Starlink launches no longer rely on Falcon 9 and that a Super Heavy booster is on its way to Kennedy Space Center. It also notes a French presidential contender wants to nationalize ArianeGroup.",
+          "ref": 19,
+          "source": "Ars Technica",
+          "tag": "太空",
+          "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "基辅市中心汽车炸弹炸死三名乌军高级军官",
+          "title_en": "Car bomb in central Kyiv kills three senior Ukrainian officers",
+          "body_zh": "BBC 报道，基辅市中心发生汽车炸弹袭击，布rig Gen Serhiy Sirchenko 等三名乌克兰高级军官死亡，他是 12 年来遇害的最高级别乌军人物。纽约时报称这是乌克兰首都出现的新袭击类型；乌方将矛头指向俄罗斯。",
+          "body_en": "A car bomb in central Kyiv killed three senior Ukrainian military figures including Brig Gen Serhiy Sirchenko, the highest-ranking Ukrainian soldier killed in 12 years, the BBC reports. The New York Times calls it a new type of attack in the capital; Ukraine blames Russia.",
+          "ref": 39,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "艾森科特出任以色列总理，特朗普致电祝贺",
+          "title_en": "Eisenkot becomes Israeli PM as Trump congratulates him",
+          "body_zh": "以色列新政府就职，甘地·艾森科特取代内塔尼亚胡出任总理，内塔尼亚胡誓言继续抗争。特朗普已致电祝贺并邀请艾森科特访问白宫，美国大使对 CBS 表示访问可能在数周内成行。",
+          "body_en": "Israel's new government took office with Gadi Eisenkot replacing Benjamin Netanyahu as prime minister; Netanyahu vows to fight on. Trump congratulated Eisenkot and invited him to the White House, with the US ambassador telling CBS a visit could happen within weeks.",
+          "ref": 40,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "日本敲定 4100 亿美元防务计划",
+          "title_en": "Japan sets $410 billion defense plan",
+          "body_zh": "路透报道，日本公布总额 4100 亿美元的防务计划，正值美国向盟友施压要求增加军费。彭博称首相高市早苗的预算方案可能与美国产生摩擦。",
+          "body_en": "Japan unveiled a $410 billion defense plan as Washington presses allies to spend more, Reuters reports. Bloomberg says PM Takaichi's budget plan risks friction with the US.",
+          "ref": 83,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQbWdHS28wOU9rcnZoenl2TmgzN3c1NUdDaENaY2tKclotaFh0dzVNUS14UjVXeEJFaGRlY1l2V0tBWnI0c3V3cU9XQ3hvRTJCenB5SzNHbld4dk1BTDFEWGdEU0Z3VzFEbjZUUW1FXzNGUEpOTDBqbF94bWE2a1F1Tnpxd0lCYmlRNm5aQ3MzSG1UVG5oUzMxYXZZT1A0LUJUQTA0a0x2bmY1NWRhcmNDSQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "英国 10 月经济零增长，弱于分析师预期。",
+    "国际油价跌至 8 月以来最低，市场押注美伊局势缓和。",
+    "橄榄球脑损伤集体诉讼崩塌，法院驳回 530 名球员的索赔。"
+  ],
+  "quick_en": [
+    "UK economy flatlined in October, weaker than analysts expected.",
+    "Oil fell to its lowest since August on hopes of easing US-Iran hostilities.",
+    "A landmark rugby concussion case collapsed as a court threw out 530 players' claims."
+  ]
+}
