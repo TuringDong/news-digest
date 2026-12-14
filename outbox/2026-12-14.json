@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-14",
+  "subject": "AI 与科技日报 2026-12-14 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-13 00:00 → 2026-12-14 07:45 (UTC+8)",
+  "headline_zh": "微软Azure全球宕机；OpenAI称证明π与e代数独立；塞尔维亚爆炸升至14死",
+  "headline_en": "Global Azure outage, OpenAI claims proof that π and e are algebraically independent, and Serbia blast death toll rises to 14",
+  "sections": [
+    {
+      "title_zh": "科技与AI",
+      "title_en": "Tech & AI",
+      "items": [
+        {
+          "title_zh": "微软Azure发生全球性宕机",
+          "title_en": "Microsoft Azure hit by global outage",
+          "body_zh": "微软Azure状态页面显示服务出现全球性中断，具体影响范围和恢复时间尚待确认。作为全球主要云服务商之一，Azure故障可能波及大量企业客户和在线服务。",
+          "body_en": "Microsoft's Azure status page reported a global service disruption, with the scope and recovery timeline still unclear. As one of the world's largest cloud providers, an Azure outage can ripple across enterprise customers and online services.",
+          "ref": 2,
+          "source": "Hacker News",
+          "tag": "基础设施",
+          "url": "https://azure.status.microsoft/en-us/status"
+        },
+        {
+          "title_zh": "OpenAI称其模型证明π与e代数独立",
+          "title_en": "OpenAI says its model proved π and e are algebraically independent",
+          "body_zh": "量子位报道，OpenAI内部模型用21页篇幅证明了π与e代数独立这一悬置百年的数学问题。若经同行验证，这将是AI辅助数学研究的标志性案例。",
+          "body_en": "QbitAI reports that an OpenAI internal model produced a 21-page proof that π and e are algebraically independent, a question open for a century. If verified, it would mark a landmark case of AI-assisted mathematics.",
+          "ref": 22,
+          "source": "量子位",
+          "tag": "AI",
+          "url": "https://www.qbitai.com/2026/12/516837.html"
+        },
+        {
+          "title_zh": "Anthropic调查：近50万Claude用户最担心AI安全与依赖",
+          "title_en": "Anthropic survey: nearly 500,000 Claude users flag safety and overreliance",
+          "body_zh": "Anthropic调查了180个国家共490,074名Claude用户，其中215,038人主动提出AI依赖问题，62%表示已观察到过度依赖迹象。用户最害怕的是丧失独立思考能力。",
+          "body_en": "Anthropic surveyed 490,074 Claude users across 180 countries; 215,038 raised AI dependence unprompted, and 62% of those said they had already seen signs of overreliance. Losing the ability to think independently was the top fear.",
+          "ref": 27,
+          "source": "IT之家",
+          "tag": "AI安全",
+          "url": "https://www.ithome.com/1/041/275.htm"
+        },
+        {
+          "title_zh": "微软总裁史密斯呼吁美国国会加快AI监管",
+          "title_en": "Microsoft President Brad Smith urges Congress to move faster on AI rules",
+          "body_zh": "史密斯在接受福克斯新闻采访时称美国正面临网络攻击激增的“完美风暴”，立法者需要为前沿AI建立法律护栏。他上周已发表博文，称技术发展速度超出集体保障公众安全的能力。",
+          "body_en": "Speaking to Fox News, Smith said the U.S. faces a 'perfect storm' of surging cyberattacks and that lawmakers must build legal guardrails for frontier AI. He wrote last week that the technology is outpacing society's ability to keep the public safe.",
+          "ref": 24,
+          "source": "IT之家",
+          "tag": "政策",
+          "url": "https://www.ithome.com/1/041/278.htm"
+        },
+        {
+          "title_zh": "中国信通院：11月国内手机出货2090万部，同比降30.7%",
+          "title_en": "CAICT: China phone shipments fell 30.7% year-on-year in November",
+          "body_zh": "中国信通院12月13日公布，2026年11月国内市场手机出货量2090.3万部，同比下降30.7%。同日CIPA数据显示10月日本相机对华出货同比暴跌49%。",
+          "body_en": "CAICT said November phone shipments in China totaled 20.903 million units, down 30.7% year-on-year. Separately, CIPA data showed Japanese camera shipments to China plunged 49% in October.",
+          "ref": 25,
+          "source": "IT之家",
+          "tag": "市场",
+          "url": "https://www.ithome.com/1/041/277.htm"
+        },
+        {
+          "title_zh": "亚马逊因安全争议下架AI玩具",
+          "title_en": "Amazon pulls AI toys after safety backlash",
+          "body_zh": "据Mashable报道，亚马逊在安全担忧引发舆论反弹后下架了相关AI玩具。具体下架范围和原因尚待亚马逊官方确认。",
+          "body_en": "Amazon removed AI toys from sale after safety concerns sparked an outcry, according to Mashable. The exact scope and Amazon's official reasoning have yet to be confirmed.",
+          "ref": 82,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DcDhFXzJQeVRlVG1Jc3Jzd3RmVEdfaGV4NnhxM2t3dlpIV25IcHNYNUJDeDBTR2l0eWluRXJDT3hoNUJFR2szMEJwZUNVRkg5czBSWHdhVnA1em5z?oc=5"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "塞尔维亚军工厂爆炸死亡升至14人，1700余人受伤",
+          "title_en": "Serbia explosives plant blast kills 14, injures over 1,700",
+          "body_zh": "塞尔维亚Barič一处军工厂爆炸死亡人数升至14人，超过1700人受伤，数千人仍无法回家。爆炸原因尚不清楚，官员警告不要猜测；古特雷斯已就此发声。",
+          "body_en": "The death toll from an explosion at a military plant in Barič, Serbia, rose to 14, with more than 1,700 injured and thousands still displaced. The cause remains unclear and officials warned against speculation; UN chief Guterres commented on the blast.",
+          "ref": 37,
+          "source": "BBC World",
+          "tag": "事故",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "加拿大与印度将削减或取消大部分双边关税",
+          "title_en": "Canada and India to cut or eliminate most bilateral tariffs",
+          "body_zh": "加拿大总理卡尼表示，两国已成功结束贸易协议谈判，将削减或取消大部分双边关税。这标志着两国关系在经历数年紧张后出现缓和。",
+          "body_en": "Canadian Prime Minister Carney said the two countries successfully concluded trade deal negotiations and will cut or eliminate most bilateral tariffs. The move signals a thaw after years of tensions.",
+          "ref": 42,
+          "source": "BBC World",
+          "tag": "贸易",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "凯恩获BBC年度体育人物",
+          "title_en": "Harry Kane named BBC Sports Personality of the Year",
+          "body_zh": "英格兰队长哈里·凯恩当选BBC 2026年度体育人物，同时获评年度最佳男足球员。这是对其年度表现的全国性认可。",
+          "body_en": "England captain Harry Kane was named BBC Sports Personality of the Year 2026 and Men's Footballer of the Year. The award caps a standout year for the striker.",
+          "ref": 48,
+          "source": "BBC Sport",
+          "tag": "体育",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "Google Fi新增Verizon作为第二张5G网络。",
+    "阿斯顿·马丁终止与为以色列军方供应无人机的赞助商Ondas的合作，部分员工此前因此离职。",
+    "中国中央气象台发布暴雪蓝色预警和冰冻黄色预警，9省区市有大到暴雪。"
+  ],
+  "quick_en": [
+    "Google Fi adds Verizon as its second 5G network.",
+    "Aston Martin ended its sponsorship with Ondas, a drone maker supplying the Israeli military, after some staff quit over the deal.",
+    "China's meteorological agency issued blue alerts for blizzards and freezing rain across nine provinces."
+  ]
+}
