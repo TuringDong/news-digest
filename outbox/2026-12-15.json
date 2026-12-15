@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-15",
+  "subject": "AI 与科技日报 2026-12-15 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-14 00:00 → 2026-12-15 07:45 (UTC+8)",
+  "headline_zh": "甘肃地震致62人遇难；OpenAI 推 Skydive 语音操控电脑；Perplexity 估值冲至 350 亿美元",
+  "headline_en": "Gansu quake kills 62; OpenAI launches Skydive voice-controlled computer use; Perplexity raises at $35B valuation",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "OpenAI 发布 Skydive：用语音直接操控电脑",
+          "title_en": "OpenAI launches Skydive, letting ChatGPT control your Mac by voice",
+          "body_zh": "OpenAI 为 ChatGPT 的 macOS 桌面应用推出重大升级，新界面名为 Skydive，基于新的 GPT-6.1 Terra 模型，可跨应用点击、操作，号称比人手动操作更快。用户可以直接对模型说话来指挥电脑完成任务。",
+          "body_en": "OpenAI rolled out a major upgrade to ChatGPT's macOS desktop app, branding the new interface Skydive. Built on its new GPT-6.1 Terra model, it can click through apps and complete tasks that OpenAI says would take a human a fraction of the time.",
+          "ref": 17,
+          "source": "The Verge",
+          "tag": "AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "title_zh": "Perplexity 以 350 亿美元估值融资，英伟达参投",
+          "title_en": "Perplexity raises at $35B valuation with Nvidia participating",
+          "body_zh": "Perplexity 在新一轮融资中估值达到 350 亿美元，英伟达参与投资。报道称其转向企业级 AI 的策略正在见效。",
+          "body_en": "Perplexity has raised a new round at a $35 billion valuation, with Nvidia among the investors. TechCrunch reports its pivot to enterprise AI is paying off.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        },
+        {
+          "title_zh": "谷歌重构 Gemini Agent，正面迎战 Muse 与 Dots",
+          "title_en": "Google overhauls Gemini Agent to take on Muse and Dots",
+          "body_zh": "谷歌推出新版 AI 智能体 Gemini Agent，核心是跨消息上下文的单一对话流，并新增“智能体”专属标签页，目标直指 Instinct、Muse 和 OpenAI 的 Dot。同时 Gemini Live 实时对话功能也获得新能力。",
+          "body_en": "Google unveiled a revamped Gemini Agent, built around a single conversation thread that spans messaging contexts and housed in a dedicated Agent tab. It's aimed squarely at Instinct, Muse and OpenAI's Dot, with new capabilities also added to Gemini Live.",
+          "ref": 33,
+          "source": "IT之家",
+          "tag": "AI",
+          "url": "https://www.ithome.com/1/041/827.htm"
+        },
+        {
+          "title_zh": "ClickHouse 获高盛 5 亿美元融资，估值 250 亿美元",
+          "title_en": "ClickHouse raises $500M from Goldman Sachs at $25B valuation",
+          "body_zh": "面向 AI 智能体的数据库公司 ClickHouse 完成 5 亿美元融资，估值从约一年前的 150 亿美元跃升至 250 亿美元。高盛是本轮投资方。",
+          "body_en": "ClickHouse, a database startup built for AI agents, raised $500 million from Goldman Sachs at a $25 billion valuation. That's up from $15 billion about a year ago.",
+          "ref": 11,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+        },
+        {
+          "title_zh": "医生时薪 500 美元“克隆”自己，供药企访谈",
+          "title_en": "Doctors paid $500 an hour to create AI clones of themselves",
+          "body_zh": "MIT 科技评论报道，一批初创公司正付费请医生录制 AI 克隆体，让药企用更便宜、更快的方式做市场调研，替代访谈真人医生。药企每年为这类调研向医生支付数十亿美元。",
+          "body_en": "A wave of startups is paying doctors $500 an hour to build AI clones of themselves, betting pharma companies will interview the clones instead of the real thing for market research. Drugmakers already spend billions a year paying doctors for such research.",
+          "ref": 25,
+          "source": "MIT Tech Review",
+          "tag": "AI",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        },
+        {
+          "title_zh": "AI 黑客利用微软 IIS 漏洞攻击约 80 个美国政府机构",
+          "title_en": "AI-assisted hackers hit about 80 US government agencies via Microsoft IIS flaw",
+          "body_zh": "路透社报道，微软 IIS 软件曝出漏洞后，NASA、能源部、专利商标局等近 80 个联邦、州和地方政府机构遭新一轮攻击，黑客在攻击中使用了 AI 工具。网络安全公司 SocRadar 参与追踪，事件严重程度尚待确认。",
+          "body_en": "Reuters reports that roughly 80 federal, state and local US agencies — including NASA, the Energy Department and the Patent and Trademark Office — have been hit in a new wave of attacks exploiting a recently disclosed Microsoft IIS flaw, with AI tools used in the campaign. Security firm SocRadar is tracking the activity; the severity is not yet clear.",
+          "ref": 31,
+          "source": "IT之家",
+          "tag": "安全",
+          "url": "https://www.ithome.com/1/041/828.htm"
+        },
+        {
+          "title_zh": "Kodiak 在得州启动无人卡车商业货运，为宜家送货",
+          "title_en": "Kodiak launches commercial driverless trucking in Texas for Ikea",
+          "body_zh": "Kodiak AI 正式撤掉长途半挂车上的安全员，在达拉斯与休斯敦之间的公共高速公路上每天为宜家运送货物。首趟运行在 12 月 5 日完成，此前经历了四年、80 万英里的监督测试。",
+          "body_en": "Kodiak AI has pulled the safety driver out of its long-haul semitrucks, running daily driverless freight for Ikea between Dallas and Houston on public highways. The first run took place December 5, capping four years of supervised testing across 800,000 miles.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "硬件",
+          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+        },
+        {
+          "title_zh": "苹果推送 watchOS/macOS 27.3，Siri Recap 与 Live Rewind 跳票",
+          "title_en": "Apple ships watchOS and macOS 27.3, but Siri Recap and Live Rewind slip",
+          "body_zh": "苹果发布 watchOS 27.3 和 macOS 27.3 正式版，Siri AI 支持单次请求操控多个智能家居设备，macOS 首次原生支持实时活动。但 Siri Recap 和 Live Rewind 两项音频智能功能未随本次更新上线，苹果称仍在打磨，继续留在测试版中。",
+          "body_en": "Apple released watchOS 27.3 and macOS 27.3, adding Siri AI control of multiple smart-home devices in one request and native Live Activities on the Mac for the first time. Siri Recap and Live Rewind, two audio-intelligence features, did not ship with the update and remain in developer and public betas.",
+          "ref": 35,
+          "source": "IT之家",
+          "tag": "硬件",
+          "url": "https://www.ithome.com/1/041/826.htm"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "甘肃会宁 5.8 级地震致至少 62 人遇难",
+          "title_en": "Magnitude 5.8 quake in Gansu kills at least 62",
+          "body_zh": "甘肃会宁发生 5.8 级地震，已造成至少 62 人死亡，数千间房屋受损，救援人员在严寒中搜寻幸存者。据报道，当地已安置受灾群众 7525 人，多国政府和领导人表达慰问。",
+          "body_en": "A magnitude 5.8 earthquake in Huining, Gansu, has killed at least 62 people and damaged thousands of homes, with rescuers searching in freezing conditions. Reports say 7,525 people have been relocated, and several governments have sent condolences.",
+          "ref": 45,
+          "source": "BBC World",
+          "tag": "灾害",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "普京视频出席 G20 称乌克兰战争并非“入侵”",
+          "title_en": "Putin tells G20 by video that Ukraine war is not an invasion",
+          "body_zh": "普京以视频方式向 G20 领导人发表讲话，坚称对乌克兰的战争不是“入侵”，并抨击西方制裁。特朗普随后表示结束战争“需要双方配合”，峰会因乌克兰问题出现分歧。",
+          "body_en": "Addressing G20 leaders by video link, Putin insisted the war in Ukraine is not an invasion and blasted Western sanctions. Trump later said ending the war \"takes two to tango,\" as the summit split over Ukraine.",
+          "ref": 44,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "以色列新内阁批准对 2023 年 10 月 7 日袭击展开调查",
+          "title_en": "Israel's new cabinet approves inquiry into October 7, 2023 attack",
+          "body_zh": "以色列新内阁批准成立调查委员会，首次追究当局在哈马斯主导的袭击中的失职。内塔尼亚胡称这是“政治洗白”，遇难者家属则表示欢迎。",
+          "body_en": "Israel's new cabinet approved a state commission of inquiry into the authorities' failures around the Hamas-led October 7, 2023 attack. Netanyahu dismissed it as a \"political whitewash,\" while bereaved families welcomed the probe.",
+          "ref": 46,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "BP 以 36 亿美元出售北海资产，结束 60 年经营",
+          "title_en": "BP agrees $3.6bn deal to exit the North Sea after 60 years",
+          "body_zh": "BP 同意以 36 亿美元出售北海业务，结束在该地区 60 年的经营。此举预计将重新引发关于英国能源战略和油气行业前景的争论。",
+          "body_en": "BP agreed a $3.6 billion deal to sell its North Sea assets, ending six decades of operations there. The move is likely to reignite debate over Britain's energy strategy and the future of its oil and gas industry.",
+          "ref": 56,
+          "source": "BBC Business",
+          "tag": "市场",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "巴西原住民领袖拉奥尼去世，享年约 94 岁",
+          "title_en": "Brazilian Indigenous leader Chief Raoni dies, aged about 94",
+          "body_zh": "巴西最受尊敬的原住民领袖拉奥尼·梅图克蒂雷去世，享年约 89 至 94 岁。他因长期反对环境破坏、保护原住民土地而获得国际关注。",
+          "body_en": "Raoni Metuktire, Brazil's most revered Indigenous leader, has died at an estimated 89 to 94. He gained international recognition for fighting environmental destruction and defending Indigenous lands.",
+          "ref": 54,
+          "source": "The Guardian World",
+          "tag": "社会",
+          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "24 个州总检察长起诉，试图阻止联邦规则允许 Kalshi、Polymarket 等预测市场开展体育博彩。",
+    "Meta 解决 Instagram、Facebook 和 WhatsApp 的宕机问题，发言人称已尽快修复并向用户道歉。",
+    "美国环保署准备在 12 月 31 日关闭可检索的网络档案，数万条历史记录面临风险。"
+  ],
+  "quick_en": [
+    "Attorneys general from 24 states sued to block a federal rule that would let prediction markets like Kalshi and Polymarket offer sports betting.",
+    "Meta resolved an outage affecting Instagram, Facebook and WhatsApp, saying it fixed the issues as quickly as possible and apologised.",
+    "The EPA is preparing to shut its searchable web archive on December 31, putting tens of thousands of historical records at risk."
+  ]
+}
