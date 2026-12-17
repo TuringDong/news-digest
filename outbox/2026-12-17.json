@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-17",
+  "subject": "AI 与科技日报 2026-12-17 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-16 00:00 → 2026-12-17 07:45 (UTC+8)",
+  "headline_zh": "谷歌10亿美元和解AI校园争议；Cloudflare称机器人流量首超人类；俄乌完成最大规模换俘",
+  "headline_en": "Google settles AI-in-schools case for $1B; Cloudflare says bots now outnumber humans online; Russia and Ukraine complete their largest prisoner swap",
+  "sections": [
+    {
+      "title_zh": "AI 与监管",
+      "title_en": "AI & Regulation",
+      "items": [
+        {
+          "title_zh": "谷歌10亿美元和解，学校可关闭AI搜索",
+          "title_en": "Google to pay $1B and let schools opt out of AI search",
+          "body_zh": "谷歌与美国联邦贸易委员会达成和解，支付创纪录的10亿美元，并允许学校关闭其搜索中的AI功能。谷歌还表示，即使学校禁用AI，仍可使用其搜索引擎，这与其11月的表态相比是重大逆转。",
+          "body_en": "Google will pay a record $1 billion to settle an FTC case and let schools turn off AI features in its search products. It also reversed its November position, saying schools can keep using its search engine even if they ban AI.",
+          "ref": 20,
+          "source": "Ars Technica",
+          "tag": "监管",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+        },
+        {
+          "title_zh": "四州总检察长起诉AI公司，要求先做安全测试",
+          "title_en": "Four state AGs sue AI companies over pre-release safety",
+          "body_zh": "四个州的总检察长表示，无需等待新立法，将依据既有的过失、公共妨害等法律，起诉AI公司以阻止高风险前沿AI的开发与发布。这是州级执法对前沿AI安全的一次直接施压。",
+          "body_en": "Four state attorneys general say they don't need new laws, invoking existing negligence and public nuisance statutes to sue AI companies and halt risky frontier development. It's a direct state-level push on frontier AI safety.",
+          "ref": 11,
+          "source": "TechCrunch",
+          "tag": "监管",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        },
+        {
+          "title_zh": "谷歌发布首个前沿网络安全模型Titanium",
+          "title_en": "Google launches Titanium, its first frontier cyber model",
+          "body_zh": "谷歌推出首个专门面向网络安全的前沿模型Titanium，称其能力显著，并已用于帮助研究人员发现关键系统中的零日漏洞。",
+          "body_en": "Google unveiled Titanium, its first frontier model built specifically for cybersecurity. The company says it has already helped researchers uncover zero-day vulnerabilities in critical systems.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        },
+        {
+          "title_zh": "Cloudflare：机器人流量首次超过人类",
+          "title_en": "Cloudflare: bots now outnumber humans online",
+          "body_zh": "Cloudflare年度互联网回顾显示，互联网流量空前繁忙，但机器人流量首次超过人类。报告称这解释了为何网络“越来越热闹却越来越孤独”。",
+          "body_en": "Cloudflare's annual internet review finds traffic at record highs, but bots now outnumber humans for the first time. The report says that helps explain why the web feels busier yet lonelier.",
+          "ref": 24,
+          "source": "MIT Tech Review",
+          "tag": "趋势",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+        },
+        {
+          "title_zh": "OpenAI讨论最早2月底递交IPO文件",
+          "title_en": "OpenAI weighs filing for IPO as early as late February",
+          "body_zh": "据The Information报道，OpenAI高管曾讨论最早在2月下旬提交IPO文件，为春季上市做准备。管理层仍在评估多个时间表，任何计划都可能随市场变化调整。",
+          "body_en": "The Information reports OpenAI executives have discussed filing for an IPO as early as late February to prepare for a spring listing. Management is still weighing several timelines, and any schedule could shift with market conditions.",
+          "ref": 35,
+          "source": "IT之家",
+          "tag": "市场",
+          "url": "https://www.ithome.com/1/043/194.htm"
+        },
+        {
+          "title_zh": "英伟达股价下挫，黄仁勋身家几近腰斩",
+          "title_en": "Nvidia slump nearly halves Jensen Huang's fortune",
+          "body_zh": "据彭博亿万富翁指数，黄仁勋净资产已降至约1030亿美元，较10月初1980亿美元的峰值接近腰斩，仍位列全球第18。英伟达股价从10月28日至12月15日累计下跌约45%。",
+          "body_en": "Jensen Huang's net worth has fallen to about $103 billion, nearly half its early-October peak of $198 billion, per Bloomberg's index; he still ranks 18th globally. Nvidia shares fell roughly 45% between October 28 and December 15.",
+          "ref": 33,
+          "source": "IT之家",
+          "tag": "市场",
+          "url": "https://www.ithome.com/1/043/196.htm"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "俄乌完成开战以来最大规模换俘",
+          "title_en": "Russia and Ukraine complete largest prisoner swap of the war",
+          "body_zh": "俄乌在周二至周三于白俄罗斯交换了2000多名战俘，为开战以来最大规模。美国特使库什纳和威特科夫到场，并与双方官员会面。",
+          "body_en": "Russia and Ukraine swapped more than 2,000 prisoners of war in Belarus on Tuesday and Wednesday, the largest exchange since the war began. US envoys Jared Kushner and Steve Witkoff attended and met officials from both sides.",
+          "ref": 46,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "以色列炮击致四名联合国维和人员死亡",
+          "title_en": "Israeli artillery kills four UN peacekeepers in southern Syria",
+          "body_zh": "联合国机构称，四名尼泊尔籍维和人员在叙利亚南部戈兰高地遇袭身亡。以色列军方表示，炮火“无意中”击中了联合国阵地。",
+          "body_en": "Four Nepalese peacekeepers were killed in southern Syria's Golan Heights, a UN agency said. Israel's military said artillery fire “inadvertently” hit a UN position.",
+          "ref": 45,
+          "source": "BBC World",
+          "tag": "冲突",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "美国最高法院将复审卡罗尔诉特朗普案",
+          "title_en": "US Supreme Court to review E Jean Carroll judgment against Trump",
+          "body_zh": "美国最高法院同意复审作家E·简·卡罗尔对特朗普的诽谤案判决。2024年，特朗普被判向卡罗尔支付8300万美元赔偿。",
+          "body_en": "The US Supreme Court agreed to review the defamation judgment against Donald Trump in favor of writer E Jean Carroll. In 2024 he was ordered to pay her $83 million.",
+          "ref": 47,
+          "source": "BBC World",
+          "tag": "司法",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "澳大利亚伍尔沃思遭遇网络攻击，线上服务停摆，首周销售额损失1.8亿澳元。",
+    "研究称美国为AI数据中心新建的燃气电厂每年或排放8.64亿吨温室气体。",
+    "中国民航局就充电宝乘机新规征求意见，称将预留合理过渡期。"
+  ],
+  "quick_en": [
+    "Australia's Woolworths lost A$180 million in sales in the first week of an outage after a cyberattack took down its online shopping.",
+    "A study says planned gas plants for US AI datacenters could emit 864 million tons of greenhouse gases a year.",
+    "China's civil aviation regulator is seeking comment on new power-bank rules for flights and promises a reasonable transition period."
+  ]
+}
