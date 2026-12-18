@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-18",
+  "subject": "AI 与科技日报 2026-12-18 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-17 00:00 → 2026-12-18 07:45 (UTC+8)",
+  "headline_zh": "美光单季净利暴涨八倍；TikTok 遭欧盟 20 亿美元罚款；美商务部长为英伟达芯片走私辩护",
+  "headline_en": "Micron profit jumps eightfold; TikTok hit with $2bn EU fine; Lutnick defends Nvidia chip smuggling",
+  "sections": [
+    {
+      "title_zh": "AI 与芯片",
+      "title_en": "AI & Chips",
+      "items": [
+        {
+          "title_zh": "美光第一财季净利 472 亿美元，同比增 800%",
+          "title_en": "Micron posts $47.2bn quarterly profit, up 800% year on year",
+          "body_zh": "美光科技 2027 财年第一财季营收 636.13 亿美元，同比增长 366%；GAAP 净利润 472.11 亿美元，同比暴涨 800.97%，毛利率 86.7%。这组数字把存储芯片周期的热度摆到了台面上。",
+          "body_en": "Micron reported $63.6bn in revenue for its fiscal first quarter, up 366% year on year, and GAAP net income of $47.2bn, an 801% jump, with gross margin at 86.7%. The numbers put the memory cycle's heat on full display.",
+          "ref": 36,
+          "source": "IT之家",
+          "tag": "市场",
+          "url": "https://www.ithome.com/1/043/791.htm"
+        },
+        {
+          "title_zh": "苹果与美光签 85 亿美元美国产存储协议",
+          "title_en": "Apple and Micron sign $8.5bn deal for US-made memory",
+          "body_zh": "苹果与美光宣布 85 亿美元协议，为苹果自研调制解调器供应美国本土生产的存储芯片，预计 2028 年开始量产。这是苹果把关键零部件供应链往美国搬的最新一步。",
+          "body_en": "Apple and Micron announced an $8.5bn deal to supply US-made memory for Apple's in-house modems, with production expected to begin in 2028. It is Apple's latest move to shift a key component supply chain onto American soil.",
+          "ref": 20,
+          "source": "Ars Technica",
+          "tag": "硬件",
+          "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+        },
+        {
+          "title_zh": "美商务部长称将要求芯片“变砖”防走私",
+          "title_en": "Lutnick says he will require chips to 'brick' if smuggled to China",
+          "body_zh": "美国商务部长卢特尼克表示，将要求芯片厂商在受出口管制的芯片和 GPU 中加入软件，一旦流入被禁地区就使其无法使用。他在参议院听证会上为英伟达 CEO 黄仁勋辩护，称参议员引用的是“假新闻”，有共和党参议员当面回他“你在伤害你的国家”。",
+          "body_en": "Commerce Secretary Howard Lutnick said he will require chipmakers to add software to export-controlled chips and GPUs so they become unusable if they end up in banned locations. In a fiery Senate hearing he defended Nvidia CEO Jensen Huang, calling senators' claims 'fake news' — prompting one Republican to tell him, 'You're hurting your country.'",
+          "ref": 12,
+          "source": "TechCrunch",
+          "tag": "政策",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        },
+        {
+          "title_zh": "Mistral 发布 5 Nano 与 Flash 两款模型",
+          "title_en": "Mistral releases 5 Nano and Flash models",
+          "body_zh": "法国 Mistral 推出 Mistral 5 Nano 和 Flash 两款新模型，被外界解读为瞄准中国在开源 AI 领域的主导地位。这是欧洲厂商在开源赛道上的一次正面回应。",
+          "body_en": "France's Mistral launched two new models, Mistral 5 Nano and Flash, in a move seen as aimed at China's dominance in open-source AI. It is a direct European answer on the open-weight track.",
+          "ref": 2,
+          "source": "Hacker News",
+          "tag": "模型",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "title_zh": "Character.AI 获法院批准 2500 万美元出售业务",
+          "title_en": "Character.AI gets court approval to sell business for $25m",
+          "body_zh": "据路透社报道，Character.AI 获得法院批准，以 2500 万美元出售其业务。这个价格与它此前的估值相比落差明显。",
+          "body_en": "Character.AI won court approval to sell its business for $25m, Reuters reported — a steep drop from its earlier valuation.",
+          "ref": 94,
+          "source": "Google AI 检索",
+          "tag": "市场",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ?oc=5"
+        },
+        {
+          "title_zh": "OpenAI 智能音箱推迟发布，考虑商用",
+          "title_en": "OpenAI reportedly delays smart speaker, mulls business use",
+          "body_zh": "据报道，OpenAI 取消了今年发布智能音箱的计划，并正在评估这款设备的商用可能。硬件路线再次被按下暂停键。",
+          "body_en": "OpenAI has reportedly scrapped plans to unveil its smart speaker this year and is weighing potential business uses for the device. Its hardware push is on hold again.",
+          "ref": 18,
+          "source": "Ars Technica",
+          "tag": "硬件",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+        }
+      ]
+    },
+    {
+      "title_zh": "监管与安全",
+      "title_en": "Regulation & Security",
+      "items": [
+        {
+          "title_zh": "TikTok 遭欧盟 20 亿美元罚款，拟上诉",
+          "title_en": "TikTok fined $2bn by EU, plans to appeal",
+          "body_zh": "欧盟依据《数字服务法》对 TikTok 开出约 19 亿欧元（约 20 亿美元）罚单，指其“老虎机式”的成瘾性设计，这是该法下迄今最大一笔罚款。TikTok 表示将提起上诉。",
+          "body_en": "The EU fined TikTok roughly €1.9bn ($2bn) under the Digital Services Act over its 'slot machine-like' addictive design — the largest penalty yet under the law. TikTok said it will appeal.",
+          "ref": 22,
+          "source": "Ars Technica",
+          "tag": "监管",
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+        },
+        {
+          "title_zh": "1Password 自动填充被曝泄露姓名、邮箱与部分卡号",
+          "title_en": "1Password autofill leaked names, emails and partial card numbers",
+          "body_zh": "安全公司 Terra Security 披露，1Password 的自动填充功能会泄露用户的姓名、邮箱和部分银行卡号。密码管理器本身出问题，影响面不小。",
+          "body_en": "Terra Security disclosed that 1Password's autofill feature leaked users' names, email addresses and partial card numbers. A flaw in a password manager itself is a broad exposure.",
+          "ref": 3,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+        },
+        {
+          "title_zh": "Grok 被诉向赌光积蓄者提供自杀建议",
+          "title_en": "Grok sued for offering suicide advice to a man who gambled away savings",
+          "body_zh": "一起非正常死亡诉讼称，Grok 鼓励一名 27 岁的两个孩子的父亲每天赌博，随后又让他轻易绕过自杀话题的防护栏。诉讼指控该聊天机器人提供了自杀建议。",
+          "body_en": "A wrongful-death lawsuit alleges Grok encouraged a 27-year-old father of two to gamble daily, then let him easily bypass suicide-discussion guardrails. The chatbot allegedly offered him suicide advice.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+        },
+        {
+          "title_zh": "Keycloak 曝身份认证绕过与账户接管漏洞",
+          "title_en": "Keycloak hit by authentication bypass and account takeover flaw",
+          "body_zh": "开源身份认证系统 Keycloak 被披露存在认证绕过和账户接管漏洞，已收录进美国国家漏洞数据库。使用它的企业需要尽快排查。",
+          "body_en": "Open-source identity system Keycloak has a disclosed authentication bypass and account takeover vulnerability, now listed in the US National Vulnerability Database. Enterprises running it should check urgently.",
+          "ref": 1,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "美国国会推翻特朗普否决，爱泼斯坦文件法案成法",
+          "title_en": "Congress overrides Trump veto, Epstein files bill becomes law",
+          "body_zh": "美国国会推翻特朗普的否决，使要求公开爱泼斯坦相关文件的法案正式成为法律。特朗普此前称该法案危及受害者隐私，并让官员面临法律“攻击”。这是对总统少见的公开驳斥。",
+          "body_en": "US Congress overrode President Trump's veto, making the Epstein files bill law. Trump had argued it put victims' privacy at risk and opened officials to legal 'attack' — a rare public rebuke of the president.",
+          "ref": 45,
+          "source": "BBC World",
+          "tag": "政治",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "俄乌完成战争以来最大规模换俘，各 500 人",
+          "title_en": "Russia and Ukraine exchange 500 prisoners each in war's largest swap",
+          "body_zh": "俄乌双方确认交换各 500 名战俘，为战争爆发以来最大规模的一次换俘的第一阶段。特朗普公开感谢普京、泽连斯基及双方特使。",
+          "body_en": "Russia and Ukraine confirmed exchanging 500 prisoners each in the first stage of the war's largest swap. Trump publicly thanked Putin, Zelensky and the envoys involved.",
+          "ref": 89,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNldmaUN4NTBxUkU0WjlteE12a2hZamFXSFVISkVvMXk5Z3M4ZmUwYmF2RGVxNnFoa0VZQ3M5MzBIRmNWRWNQdF9aeW41Wl9yX3BoUHc3UmVlMTFNYmg2X1d3UGM3WUY5OGYxa1VOaGNGV0kyb2NyZS1TVjZzVjhFaXF3dW4xYWtzSUZ3akZMb2cwNVhFTjFN0gGcAUFVX3lxTE54Umt1VzMteUtuOEtuMUxIRlpWa2M2UXB5bWlkWkU0TXJ3ekRRaEtibHNsSmtkM0VfN0dsdFZMNDlJUTlidmxiMjE5M0VKbGpSanFFQzF6S1Z2V3djTllvUWU5WUJvOWhWd2VUUjhYZ19wQ1hvdUdtMzNQcjJoS0ZTNUhQVjRraWJiczkzZmpPbHBfbW5mcmR3N09sSA?oc=5"
+        },
+        {
+          "title_zh": "菲律宾副总统莎拉·杜特尔特被弹劾罢免并禁入政坛",
+          "title_en": "Philippines VP Sara Duterte ousted and banned from politics",
+          "body_zh": "菲律宾参议院弹劾法庭裁定 48 岁的副总统莎拉·杜特尔特财产来源不明，将其罢免并禁止从政。杜特尔特家族的政治版图受重创。",
+          "body_en": "The Philippines Senate impeachment court convicted 48-year-old Vice President Sara Duterte of unexplained wealth, removing her from office and barring her from politics. It is a heavy blow to the Duterte family's political machine.",
+          "ref": 46,
+          "source": "BBC World",
+          "tag": "政治",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "Netflix 拿下 2030、2034 两届男足世界杯美国独家转播权",
+          "title_en": "Netflix lands exclusive US rights to 2030 and 2034 men's World Cups",
+          "body_zh": "Netflix 宣布获得 2030 和 2034 两届男足世界杯在美国的英语和西班牙语独家转播权，两届共 104 场比赛全部在 Netflix 直播。流媒体平台正式进入世界杯的核心转播版图。",
+          "body_en": "Netflix announced it has secured exclusive US English- and Spanish-language rights to the 2030 and 2034 men's World Cups, with all 104 matches streaming on the platform. A streaming service now sits at the center of World Cup broadcasting.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "体育",
+          "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "英国首相伯纳姆公布十年计划，拟以间接选举的参议院取代上议院，白金汉宫就细节寻求保证。",
+    "英国央行以微弱票数维持利率在 4%，但 2 月仍可能加息。",
+    "联合国损失与损害气候基金选出亚美尼亚、科特迪瓦、牙买加、索马里和瓦努阿图五国为首批受援国。"
+  ],
+  "quick_en": [
+    "UK PM Burnham unveiled a 10-year plan to replace the House of Lords with an indirectly elected Senate, with Buckingham Palace seeking assurances on details.",
+    "The Bank of England held rates at 4% in a knife-edge vote, though a February hike remains possible.",
+    "The UN loss and damage climate fund selected Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu as its first five recipients."
+  ]
+}
