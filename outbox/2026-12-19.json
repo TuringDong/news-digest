@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-19",
+  "subject": "AI 与科技日报 2026-12-19 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-18 00:00 → 2026-12-19 07:45 (UTC+8)",
+  "headline_zh": "Anthropic 估值破 2 万亿；谷歌 AI 研究员离职警告「AI 切尔诺贝利」；曼吉奥内获刑 35 年",
+  "headline_en": "Anthropic hits $2T valuation; Google AI researcher quits warning of 'AI Chernobyl'; Mangione sentenced to 35 years",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "Anthropic 估值破 2 万亿美元，华尔街押注加速",
+          "title_en": "Anthropic's valuation tops $2 trillion as Wall Street bets on acceleration",
+          "body_zh": "据 IT 之家早报，Anthropic 市值已突破 2 万亿美元。TechCrunch 指出，华尔街为其描绘了万亿美元级营收前景，而公司自身、安全研究者和立法者却在呼吁放慢前沿模型的开发节奏。资本市场的加速预期与公司公开的安全立场之间，张力正在变大。",
+          "body_en": "Anthropic's market value has crossed $2 trillion, according to IT Home's morning briefing. TechCrunch reports that Wall Street is projecting trillion-dollar revenues for the company even as Anthropic, safety researchers and lawmakers push to slow the pace of frontier model development — a widening gap between investor expectations and the company's stated caution.",
+          "ref": 10,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+        },
+        {
+          "title_zh": "谷歌顶级 AI 研究员离职，警告「AI 切尔诺贝利」",
+          "title_en": "Leading Google AI researcher resigns, warning of an 'AI Chernobyl'",
+          "body_zh": "《卫报》报道，一位谷歌顶级 AI 研究员辞职，并在离职时警告可能出现「AI 切尔诺贝利」，呼吁行业放慢速度。量子位另称，谷歌 Jeff Dean 离职内幕曝光，谢尔盖·布林重新掌权。两件事叠加，让谷歌 AI 团队的人事动荡成为焦点。",
+          "body_en": "The Guardian reports that a leading Google AI researcher has resigned, warning of a possible 'AI Chernobyl' and calling for a slowdown. Separately, QbitAI says Jeff Dean's departure has exposed internal turmoil, with Sergey Brin back in control — putting Google's AI leadership under scrutiny.",
+          "ref": 94,
+          "source": "Google AI 检索",
+          "tag": "人事",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5"
+        },
+        {
+          "title_zh": "OpenAI 内部调查：研究员说不清自家 AI 做了什么决定",
+          "title_en": "OpenAI survey: researchers can't say what their own AI decided",
+          "body_zh": "据路透社报道，OpenAI 让 94 名研究人员回答 540 道选择题，考察他们是否清楚 Codex 在某次工作中做了什么。涉及研究者眼中最重要的决策时，即便只算他们尝试作答的题目，正确率也只有 51%，随机猜测为 33%。随着自主智能体承担更多研发工作，关键决策可能越来越多由机器做出。",
+          "body_en": "OpenAI asked 94 researchers 540 multiple-choice questions about what its Codex coding tool had done in a recent task, Reuters reports. On the decisions they considered most important, accuracy was just 51% among those who attempted an answer — against 33% for random guessing. As autonomous agents take on more R&D work, more key decisions may end up being made by machines.",
+          "ref": 32,
+          "source": "IT之家",
+          "tag": "研究",
+          "url": "https://www.ithome.com/1/044/362.htm"
+        },
+        {
+          "title_zh": "FTC 与 DOJ：反向收购人才必须过反垄断审查",
+          "title_en": "FTC and DOJ: reverse acquihires must face antitrust review",
+          "body_zh": "美国联邦贸易委员会与司法部发布政策声明，称这类同时收购人才与技术的「反向收购」交易须接受反垄断审查。在 AI 时代，科技巨头用这种方式吞并初创公司已很常见。这意味着过去绕开审查的路径被堵上。",
+          "body_en": "The FTC and DOJ issued a policy statement saying 'reverse acquihire' deals — where one company takes both talent and technology from another — must go through antitrust review. Such deals have become a common way for tech giants to absorb startups, especially in AI, and the statement closes a route that often bypassed scrutiny.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "政策",
+          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+        },
+        {
+          "title_zh": "EFF 要求谷歌允许关闭搜索中的 AI，并推出移除插件",
+          "title_en": "EFF demands Google let users turn off AI in Search, ships a removal extension",
+          "body_zh": "数字权利组织 EFF 呼吁谷歌让所有人能关闭搜索中的 AI 功能，同时发布了一款免费浏览器扩展，可移除谷歌和必应中的 AI 生成摘要。这是对搜索产品默认嵌入 AI 的直接施压。",
+          "body_en": "The digital rights group EFF is calling on Google to let everyone turn off AI in Search, and has released a free browser extension that strips AI-generated summaries from Google and Bing. It's a direct pushback against AI being baked into search by default.",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "产品",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        },
+        {
+          "title_zh": "Redis 确认 GitHub 遭入侵，签名密钥被劫持",
+          "title_en": "Redis confirms GitHub breach as signing key is hijacked",
+          "body_zh": "Redis 确认其 GitHub 账号遭入侵，被劫持的账号触及了软件包签名密钥。与此同时，BBC 报道过去两个月网络攻击数量激增，波及多项服务和知名品牌。开源供应链的安全问题再次被摆上台面。",
+          "body_en": "Redis has confirmed a GitHub breach in which hijacked accounts touched its package signing key. The BBC separately reports an explosion in hacking over the past two months, hitting services and major brands alike — putting open-source supply chain security back in the spotlight.",
+          "ref": 4,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "曼吉奥内因枪杀医保 CEO 获刑 35 年",
+          "title_en": "Mangione sentenced to 35 years for killing health insurance CEO",
+          "body_zh": "路易吉·曼吉奥内因枪杀联合健康保险 CEO 布莱恩·汤普森被判处 35 年以上监禁。庭审中汤普森家属陈述了失去亲人的痛苦，曼吉奥内则作了详细道歉。这起针对性的枪杀案曾在美国引发关于医保体系的广泛争论。",
+          "body_en": "Luigi Mangione was sentenced to more than 35 years in prison for the targeted killing of UnitedHealth CEO Brian Thompson. In an emotional court session, Thompson's family described their heartbreak and Mangione offered a detailed apology. The case had sparked a wide national debate over the US health insurance system.",
+          "ref": 45,
+          "source": "BBC World",
+          "tag": "社会",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "乌克兰再次袭击克里米亚大桥，泽连斯基呼吁延长停火",
+          "title_en": "Ukraine strikes Crimea's Kerch Bridge again as Zelenskyy urges extended ceasefire",
+          "body_zh": "俄罗斯方面称乌克兰袭击了连接克里米亚的铁路桥，俄交通部表示列车服务一度暂停，但损毁程度尚不清楚。泽连斯基同时呼吁延长停火。这是这座桥近期再次成为打击目标。",
+          "body_en": "Russia says Ukraine struck the rail bridge linking annexed Crimea to the mainland; the transport ministry said train services were temporarily suspended, though the extent of damage is unclear. Zelenskyy is simultaneously urging an extended ceasefire. It is the latest strike on the bridge in recent days.",
+          "ref": 47,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "秘鲁山体滑坡致 21 人死亡，厄尔尼诺重创拉美",
+          "title_en": "Landslide kills 21 in Peru as El Niño batters Latin America",
+          "body_zh": "秘鲁一处山体滑坡造成 21 人死亡，巴拉圭的洪水则迫使超过 3 万户家庭离开家园。报道称，历史性的厄尔尼诺现象正让拉美多国同时承压。",
+          "body_en": "A landslide in Peru has killed 21 people, while flooding in Paraguay has forced more than 30,000 households from their homes. A historic El Niño is putting several Latin American countries under pressure at once, the Guardian reports.",
+          "ref": 54,
+          "source": "The Guardian World",
+          "tag": "灾害",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "美国国务院因网络安全调查将部分系统下线，正值一个关键 Windows 漏洞被活跃利用。",
+    "AdvancedMD 因「安全顾虑」将服务 6.5 万家医疗机构的软件下线，故障已进入第二天。",
+    "英国首相提出废除上议院，引发少见回应，英国政坛震动。"
+  ],
+  "quick_en": [
+    "The US State Department took systems offline amid a cybersecurity investigation, as a critical Windows flaw is actively exploited.",
+    "AdvancedMD pulled software used by 65,000 healthcare providers offline over a 'security concern'; the outage is in its second day.",
+    "Britain's PM proposed abolishing the House of Lords, drawing an unusual palace response and shaking UK politics."
+  ]
+}
