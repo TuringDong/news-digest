@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-20",
+  "subject": "AI 与科技日报 2026-12-20 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-19 00:00 → 2026-12-20 07:45 (UTC+8)",
+  "headline_zh": "Anthropic 限制 Claude 训练研究引争议；美司法部警报系统遭黑客入侵；《沙丘3》中国首映取消",
+  "headline_en": "Anthropic limits Claude for LLM-training research; DOJ alert system hacked; Dune Part III China premiere canceled",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "Anthropic 限制 Claude 协助训练大模型",
+          "title_en": "Anthropic restricts Claude's help on LLM training",
+          "body_zh": "Anthropic 进一步限制 Claude 帮助用户研究如何训练自有大语言模型，引发依赖其技术的初创公司和研究人员不满。联合创始人 Sam McCandlish 称，此举旨在防止友商开发“安全措施缩水的竞品”，并承认“预计这一做法不受欢迎”。投资人 Sarah Guo 批评这是“过河拆桥”。",
+          "body_en": "Anthropic has further restricted Claude's ability to help users research how to train their own large language models, drawing complaints from startups and researchers who rely on its technology. Co-founder Sam McCandlish defended the move as a way to prevent rivals from building competitors with weaker safety measures, acknowledging the approach would be unpopular. Investor Sarah Guo called it 'ladder-pulling.'",
+          "ref": 31,
+          "source": "IT之家",
+          "tag": "政策",
+          "url": "https://www.ithome.com/1/044/645.htm"
+        },
+        {
+          "title_zh": "《新闻周刊》起诉 OpenAI，索赔每篇最高 15 万美元",
+          "title_en": "Newsweek sues OpenAI, seeking up to $150,000 per article",
+          "body_zh": "美国《新闻周刊》在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控其未经授权使用数万篇新闻作品训练大语言模型。这是首起由新闻机构针对 AI 训练提起的集体诉讼，若获法院批准，多家媒体的索赔可能合并审理。",
+          "body_en": "Newsweek has filed a proposed class action against OpenAI in Manhattan federal court, alleging the company used tens of thousands of its articles without authorization to train its models. It is the first class action brought by a news organization over AI training; if certified, claims from multiple outlets could be consolidated.",
+          "ref": 30,
+          "source": "IT之家",
+          "tag": "版权",
+          "url": "https://www.ithome.com/1/044/646.htm"
+        },
+        {
+          "title_zh": "FAA 吹哨人：AI 系统让空管员“困惑又沮丧”",
+          "title_en": "FAA whistleblower: AI rollout leaves controllers 'confused and frustrated'",
+          "body_zh": "一名美国联邦航空管理局空管员称，名为 SMART 的 AI 工具“仓促整合”进空管流程，让同事“困惑又沮丧”。这是 AI 进入关键基础设施后，一线人员抵触情绪的最新公开案例。",
+          "body_en": "An FAA air traffic controller says the 'hasty integration' of an AI tool called SMART has left colleagues 'confused and frustrated.' It is the latest public sign of frontline resistance as AI moves into critical infrastructure.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        },
+        {
+          "title_zh": "AI 驱动的网络攻击激增，安全负责人“压力山大”",
+          "title_en": "AI-driven cyberattacks surge, leaving security chiefs alarmed",
+          "body_zh": "TechCrunch 报道称，AI 驱动的网络攻击大幅增加，让企业首席信息安全官对防御能力感到担忧，一些人认为最坏的情况还没到来。BBC 和《卫报》也分别报道了近期黑客攻击激增、安全公司“满负荷”运转的情况。",
+          "body_en": "TechCrunch reports a sharp uptick in AI-driven cyberattacks has CISOs alarmed about their ability to defend against criminal and state attackers, with some believing the worst is yet to come. BBC and The Guardian separately described a recent explosion in hacking and cybersecurity firms running 'maxed out.'",
+          "ref": 12,
+          "source": "TechCrunch",
+          "tag": "安全",
+          "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+        },
+        {
+          "title_zh": "美司法部警报系统遭黑客入侵，国务院关停多套系统",
+          "title_en": "DOJ alert system hacked; State Department shuts down multiple systems",
+          "body_zh": "美国司法部证实，一个正在淘汰的旧版紧急警报系统遭黑客入侵，已将其关闭；安全机构 Gambit Security 最先发现，攻击者在使用 AI 测试工具 ARTEX 时意外将日志暴露在互联网上。路透社另发现国务院内部备忘录显示，该部门在调查一起可能与同一微软 IIS 漏洞有关的安全事件期间关闭了多个系统。",
+          "body_en": "The US Justice Department confirmed that a legacy emergency alert system being phased out was hacked and has been shut down; Gambit Security spotted the intrusion after attackers exposed logs online while using an AI testing tool called ARTEX. Reuters also found a State Department memo saying multiple systems were shut down during an investigation into an incident possibly tied to the same Microsoft IIS vulnerability.",
+          "ref": 28,
+          "source": "IT之家",
+          "tag": "安全",
+          "url": "https://www.ithome.com/1/044/648.htm"
+        },
+        {
+          "title_zh": "陶哲轩用 AI 一天连发 3 篇论文",
+          "title_en": "Terence Tao posts three papers in a day with AI",
+          "body_zh": "菲尔兹奖得主陶哲轩借助 AI 一天内连发 3 篇论文，其中一篇用 35 页解释 AI 给出的 5 页证明。这被视为顶级数学家将 AI 纳入日常研究流程的标志性案例。",
+          "body_en": "Fields Medalist Terence Tao posted three papers in a single day using AI, including a 35-page explanation of a five-page proof produced by AI. It is seen as a landmark case of a top mathematician folding AI into his daily research workflow.",
+          "ref": 27,
+          "source": "量子位",
+          "tag": "研究",
+          "url": "https://www.qbitai.com/2026/12/517995.html"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "《沙丘3》中国首映礼取消，发行方道歉",
+          "title_en": "Dune Part III China premiere canceled; distributor apologizes",
+          "body_zh": "科幻史诗《沙丘3》的中国首映礼被取消，发行方就达赖喇嘛言论风波道歉。美国之音称，长袍元素触动了“红线”。该片在 Ars Technica 的影评中被称为“属于这个时代的科幻三部曲”。",
+          "body_en": "The China premiere of the sci-fi epic Dune Part III has been canceled, with the distributor apologizing over a controversy involving remarks about the Dalai Lama. VOA said robe imagery touched a 'red line.' Ars Technica's review called the film a sci-fi trilogy 'for the ages.'",
+          "ref": 76,
+          "source": "BBC",
+          "tag": "文化",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NYURqWUVJYnNQVGRXZEV4dFREbU5IN0tNQlVYWUwta01QYS1USGxuSE1wXzd4clFvYUpuRXJ5SWtmTnFUejJpQ2p3UzJKR29yVHhRbUZjQUFpSmpJeHJldnhQRGpaZzDSAWxBVV95cUxQY3VtU2VCREozZHo0MW9UNXJYY25qN1FrQVRUTHlyN0U4TWF4UlpHTFZBVW9Xc1JESC0ydFNVTGFObFAzenVTZW53d1o0a1ZHZ20wSWZUeldub0k3c2JOa0h3eENkWHAxZXlfQ1A?oc=5"
+        },
+        {
+          "title_zh": "法国部署 7 万警察应对全国抗议，逮捕数百人",
+          "title_en": "France deploys 70,000 police as nationwide protests erupt",
+          "body_zh": "法国在全国抗议期间部署 7 万名警察，并禁止市中心示威，警方逮捕数百人。抗议围绕生活成本问题展开，正值圣诞购物季。",
+          "body_en": "France deployed 70,000 police officers for nationwide protests and banned city-centre demonstrations, with hundreds arrested. The cost-of-living protests coincided with the Christmas shopping rush.",
+          "ref": 79,
+          "source": "Google News World",
+          "tag": "社会",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLVhNVUpJN0hZMWV1Xy0xLUxLaXE2Q3lKb1lWaXJHal9ldzdOaXdFSTV5dmNhblBOYlNQd2tMdzY3bU85NC04elN4b2FZaTFKakhTM2J2MkN1YWhVTXlkWnI4ejFVMFdXZFJRRlVUZy1raXkxZTBXdXAzazJINEJEUG94aDg0OFZxdU1hZVJYWkgzdFQ5RVBSMVMtT2JRRlltRTBYZ3dqN0ZEQmpTelA4U04tdFVMQ2F3MnA2d3ZJbEZPVUNI?oc=5"
+        },
+        {
+          "title_zh": "厄尔尼诺重创拉美：秘鲁滑坡 21 死，厄瓜多尔至少 12 死",
+          "title_en": "El Niño devastates Latin America: 21 dead in Peru, at least 12 in Ecuador",
+          "body_zh": "秘鲁一处滑坡造成 21 人死亡，厄瓜多尔暴雨和山洪已致至少 12 人死亡，巴拉圭超过 3 万户家庭流离失所。多国正同时承受强厄尔尼诺带来的灾害。",
+          "body_en": "A landslide in Peru killed 21 people, catastrophic rains in Ecuador have left at least 12 dead, and flooding has displaced more than 30,000 households in Paraguay. Several Latin American countries are being hit simultaneously by a powerful El Niño.",
+          "ref": 50,
+          "source": "The Guardian World",
+          "tag": "灾害",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "MLB 禁止球队在 Pride Night 穿彩虹帽和特别球衣，委员 Rob Manfred 称此举是为避免“无谓且适得其反的争议”。",
+    "罗马尼亚指责俄罗斯袭击其三艘货船，事发水域位于北约国家海域。",
+    "美国国务院称将向四个盟友出售 78 亿美元武器，其中对以色列的 60 亿美元军售引发民主党高层“愤怒”。"
+  ],
+  "quick_en": [
+    "MLB banned Pride Night rainbow caps and special uniforms, with Commissioner Rob Manfred citing 'needless, counterproductive controversy.'",
+    "Romania accused Russia of attacking three cargo ships in the waters of a NATO country.",
+    "The US State Department said it will sell $7.8bn in weapons to four allies, including a $6bn arms package for Israel that drew outrage from a top Democrat."
+  ]
+}
