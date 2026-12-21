@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-21",
+  "subject": "AI 与科技日报 2026-12-21 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-20 00:00 → 2026-12-21 07:45 (UTC+8)",
+  "headline_zh": "美参院通过AI芯片出口管制；OpenAI称再解千禧年难题；曼联圣诞垫底",
+  "headline_en": "Senate passes AI chip export controls; OpenAI claims another Millennium Prize solve; Man Utd bottom at Christmas",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "美参议院通过新AI芯片出口管制法案",
+          "title_en": "US Senate passes new AI chip export control bill",
+          "body_zh": "美国参议院通过了一项新的先进人工智能芯片出口管制法案，众议院最早可能于周一审议。报道称，此举正值英伟达相关争议发酵之际，法案将进一步收紧对华先进AI芯片出口。",
+          "body_en": "The US Senate passed a new bill tightening export controls on advanced AI chips, with the House potentially taking it up as early as Monday. The move comes amid an Nvidia-related controversy and would further restrict advanced AI chip exports to China.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "政策",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        },
+        {
+          "title_zh": "OpenAI称再解一道千禧年数学难题",
+          "title_en": "OpenAI claims to have solved another Millennium Prize problem",
+          "body_zh": "OpenAI表示已解决数学界最棘手的开放问题之一，该问题困扰顶尖数学家数十年。若获验证，这将是AI在数学领域一连串突破中的最新一例，也让数学界措手不及。",
+          "body_en": "OpenAI says it has solved one of mathematics' most fiendish open problems, a challenge that has eluded top mathematicians for decades. If verified, it would be the latest in a string of AI breakthroughs that have rapidly upended the field.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        },
+        {
+          "title_zh": "华为盘古重写三大核心算子，昇腾最高加速3.5倍",
+          "title_en": "Huawei's Pangu rewrites three core operators, up to 3.5x faster on Ascend",
+          "body_zh": "华为盘古团队重写了三大核心算子，在昇腾芯片上最高实现3.5倍加速，并已全部开源。这被视为国产AI软硬件栈协同优化的一步。",
+          "body_en": "Huawei's Pangu team rewrote three core operators, delivering up to 3.5x speedups on its Ascend chips, and open-sourced all of them. It's seen as a step in co-optimizing China's domestic AI hardware-software stack.",
+          "ref": 21,
+          "source": "量子位",
+          "tag": "硬件",
+          "url": "https://www.qbitai.com/2026/12/518186.html"
+        },
+        {
+          "title_zh": "Epic新条款禁止用自家游戏训练AI，被指双标",
+          "title_en": "Epic's new terms bar using its games to train AI, drawing 'double standard' flak",
+          "body_zh": "Epic Games通知用户，新版服务条款将于2027年1月21日生效，禁止将游戏代码和内容用作生成式AI训练数据。玩家质疑其一边大力拥抱AI、一边禁止他人用自家游戏训练AI。",
+          "body_en": "Epic Games told users its new terms take effect Jan. 21, 2027, barring use of its game code and content as generative AI training data. Players accused the company of a double standard—embracing AI while blocking others from training on its games.",
+          "ref": 26,
+          "source": "IT之家",
+          "tag": "政策",
+          "url": "https://www.ithome.com/1/044/848.htm"
+        },
+        {
+          "title_zh": "《沙丘3》导演称影片零AI制作",
+          "title_en": "'Dune' director says there's no AI in the film",
+          "body_zh": "《沙丘3》导演丹尼斯·维伦纽瓦表示影片虽含大量CGI，但未使用AI，并强调不反对同行使用。他认为AI应是人类创造力的延伸，若取代创作过程就会出问题。",
+          "body_en": "Denis Villeneuve says 'Dune Part Three' uses plenty of CGI but no AI, while stressing he doesn't oppose other filmmakers using it. He argues AI should extend human creativity, and becomes a problem if it replaces the creative process.",
+          "ref": 28,
+          "source": "IT之家",
+          "tag": "文化",
+          "url": "https://www.ithome.com/1/044/846.htm"
+        },
+        {
+          "title_zh": "开发者质疑微软C#生态旁落，高管回应仍支撑核心服务",
+          "title_en": "Developers question Microsoft's C# drift; exec says it still powers core services",
+          "body_zh": "微软持续推动Rust、Go等语言在内部项目中的应用，引发开发者对C#和.NET生态未来的讨论。微软高管强调C#仍支撑大量核心业务，但不少开发者指出多个受关注的重构项目都未选用C#。",
+          "body_en": "Microsoft's push for Rust and Go in internal projects has sparked debate over the future of C# and .NET. An executive insists C# still powers plenty of core services, but developers note several high-profile rewrites skipped it.",
+          "ref": 25,
+          "source": "IT之家",
+          "tag": "软件",
+          "url": "https://www.ithome.com/1/044/849.htm"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "曼联圣诞垫底，阿森纳3-2取胜",
+          "title_en": "Man Utd bottom at Christmas as Arsenal win 3-2",
+          "body_zh": "阿森纳3-2力克曼联，恢复英超六分领先优势，曼联则自1936年以来首次在圣诞节垫底。主帅波切蒂诺和队长布鲁诺·费尔南德斯坚称球队不会降级。",
+          "body_en": "Arsenal held on for a 3-2 win over Manchester United to restore a six-point Premier League lead, leaving United bottom at Christmas for the first time since 1936. Coach Mauricio Pochettino and captain Bruno Fernandes insist they won't be relegated.",
+          "ref": 51,
+          "source": "BBC Sport",
+          "tag": "体育",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "乌克兰再袭克里米亚大桥，铁路交通中断",
+          "title_en": "Ukraine strikes Crimean Bridge again, halting rail traffic",
+          "body_zh": "乌克兰表示对普京的克里米亚大桥发动新一轮打击，桥上铁路交通已暂停，官员正检查结构受损情况。报道称基辅动用约200架无人机和导弹袭击刻赤大桥。",
+          "body_en": "Ukraine says it launched fresh strikes on Putin's Crimean Bridge, suspending rail traffic as officials inspect for damage. Reports say Kyiv used about 200 drones and missiles against the Kerch Bridge.",
+          "ref": 39,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "以色列抗议转暴力，总理称政府不会投降",
+          "title_en": "Israeli protests turn violent; PM says government 'will not surrender'",
+          "body_zh": "数千人在特拉维夫上街，响应前总理内塔尼亚胡的号召，抗议活动演变为暴力。以色列总理艾森科特表示政府“不会投降”，并谴责反政府抗议。",
+          "body_en": "Thousands took to the streets in Tel Aviv after calls from former PM Benjamin Netanyahu, and the protests turned violent. PM Eisenkot said the government 'will not surrender' and condemned the anti-government demonstrations.",
+          "ref": 40,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "塞尔维亚就造成16人死亡的工厂爆炸寻求国际协助，有报道称美方将矛头指向俄罗斯间谍。",
+    "伊朗因能源紧张下令周二全国政府机构关闭，以节省能源。",
+    "芬兰冰球传奇、首位赢得斯坦利杯的芬兰门将安蒂·涅米去世，享年43岁。"
+  ],
+  "quick_en": [
+    "Serbia seeks international help over a factory blast that killed 16, with reports that US officials blame Russian spies.",
+    "Iran ordered government offices nationwide to close Tuesday to save energy amid a tightening gas crisis.",
+    "Antti Niemi, the first Finnish goaltender to win the Stanley Cup, has died at 43."
+  ]
+}
