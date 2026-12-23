@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-23",
+  "subject": "AI 与科技日报 2026-12-23 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-22 00:00 → 2026-12-23 07:45 (UTC+8)",
+  "headline_zh": "星舰首次双回收；美AI芯片出口新规引中欧反弹；FTC起诉Roblox",
+  "headline_en": "SpaceX catches Starship and booster together; US AI chip export bill draws pushback from China and EU; FTC sues Roblox over child safety",
+  "sections": [
+    {
+      "title_zh": "科技与航天",
+      "title_en": "Tech & Space",
+      "items": [
+        {
+          "title_zh": "SpaceX 首次同时回收星舰与助推器",
+          "title_en": "SpaceX recovers Starship and booster together for the first time",
+          "body_zh": "SpaceX 第 16 次星舰试飞中，首次同时回收了超重型助推器和星舰飞船本体。这是轨道级火箭两级首次都被完整回收，被 Ars Technica 称为火箭技术的「圣杯」。",
+          "body_en": "On Starship Flight 16, SpaceX caught both the Super Heavy booster and the Starship upper stage — the first time both stages of an orbital rocket have been recovered. Ars Technica called it rocketry's \"holy grail.\"",
+          "ref": 9,
+          "source": "TechCrunch",
+          "tag": "航天",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        },
+        {
+          "title_zh": "美 AI 芯片出口新规引中欧批评",
+          "title_en": "China and EU push back on US AI chip export restrictions",
+          "body_zh": "美国国会通过新的 AI 芯片出口限制法案后，中国商务部警告将采取反制措施，欧盟也提出批评。特朗普尚未明确表示是否签署该法案。",
+          "body_en": "After Congress passed new AI chip export restrictions, China's Commerce Ministry warned of countermeasures and the EU also criticized the move. Trump has left open whether he will sign the bill.",
+          "ref": 50,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "FTC 起诉 Roblox 涉嫌误导家长",
+          "title_en": "FTC sues Roblox over child safety claims",
+          "body_zh": "美国联邦贸易委员会在犹他州联邦法院起诉 Roblox，指控其向家长虚假承诺能阻止儿童与成年人及性侵犯者接触。FTC 称 Roblox 将营收置于儿童安全之上。",
+          "body_en": "The FTC sued Roblox in Utah federal court, alleging the platform misled parents about their ability to keep children from connecting with adults and sexual predators. The agency says Roblox prioritized revenue over child safety.",
+          "ref": 12,
+          "source": "TechCrunch",
+          "tag": "监管",
+          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+        },
+        {
+          "title_zh": "Grammarly 就 AI「专家审阅」功能和解",
+          "title_en": "Grammarly settles lawsuit over AI 'Expert Review' feature",
+          "body_zh": "Grammarly 母公司 Superhuman 同意支付 300 万至 350 万美元，和解记者 Julia Angwin 发起的集体诉讼。诉讼指其 AI 功能未经许可使用了 Verge 员工等专家的姓名。",
+          "body_en": "Grammarly parent Superhuman agreed to pay $3 million to $3.5 million to settle a class action brought by journalist Julia Angwin. The suit alleged its AI \"Expert Review\" feature used the names of Verge staff and other experts without permission.",
+          "ref": 13,
+          "source": "The Verge",
+          "tag": "法律",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+        },
+        {
+          "title_zh": "数学家要求 OpenAI 公开证明过程",
+          "title_en": "Mathematicians challenge OpenAI to show its work",
+          "body_zh": "OpenAI 和 Anthropic 声称解决了若干重大数学问题，但数学家们指出它们不愿遵循「展示过程」这一基本规则。The Verge 报道称，两家公司甚至没有规范地公布发现。",
+          "body_en": "OpenAI and Anthropic claim to have solved some of the biggest math problems, but mathematicians say they are reluctant to follow the field's cardinal rule: show your work. The Verge reports they have even stopped properly announcing their discoveries.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+        },
+        {
+          "title_zh": "Linux 内核 8 年老漏洞可致 root 提权",
+          "title_en": "8-year-old Linux kernel flaw allows root access",
+          "body_zh": "一个可追溯到 2018 年 12 月的 Linux 内核提权漏洞被公开，攻击者可借此获得 root 权限。Ars Technica 称其为近期一系列内核漏洞中的最新一例。",
+          "body_en": "A Linux kernel privilege escalation flaw dating back to December 2018 has been disclosed, allowing attackers to gain root access. Ars Technica calls it the latest in a string of kernel vulnerabilities.",
+          "ref": 21,
+          "source": "Ars Technica",
+          "tag": "安全",
+          "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
+        },
+        {
+          "title_zh": "Uber 与文远知行自动驾驶扩至伦敦",
+          "title_en": "Uber and WeRide expand self-driving partnership to London",
+          "body_zh": "Uber 与文远知行将自动驾驶合作扩展至伦敦，文远知行的 GXR 自动驾驶车辆预计未来几周内上路。这是中国自动驾驶公司进入欧洲核心城市的又一动作。",
+          "body_en": "Uber and WeRide are expanding their self-driving partnership to London, with WeRide's GXR autonomous vehicles expected on the road in the coming weeks. It marks another move by a Chinese autonomous driving firm into a major European city.",
+          "ref": 10,
+          "source": "TechCrunch",
+          "tag": "出行",
+          "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+        },
+        {
+          "title_zh": "NASA 因热控问题安排紧急太空行走",
+          "title_en": "NASA schedules emergency spacewalks over space station thermal issue",
+          "body_zh": "国际空间站出现热控问题，NASA 安排了紧急太空行走。Ars Technica 指出，NASA 历来对冷却系统问题反应迅速。",
+          "body_en": "NASA has scheduled emergency spacewalks to address a thermal issue on the International Space Station. Ars Technica notes the agency has historically moved quickly on cooling system problems.",
+          "ref": 18,
+          "source": "Ars Technica",
+          "tag": "航天",
+          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "乌克兰首次用国产弹道导弹打击俄目标",
+          "title_en": "Ukraine claims first strike with domestically produced ballistic missile",
+          "body_zh": "泽连斯基称乌克兰自主研发的弹道导弹首次成功命中俄罗斯目标。与此同时，俄乌在首个圣诞停火前加强了对桥梁的攻击。",
+          "body_en": "Zelensky says Ukraine's domestically developed ballistic missile successfully hit a Russian target for the first time. Meanwhile, Russia and Ukraine stepped up attacks on bridges ahead of the first Christmas ceasefire.",
+          "ref": 86,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUks0akZDWkFlSW1ybmVVMUM5aHllLVZFTGVXQzJjRlYxb094UVk0djRJX1pxMU5rcjFZVzFEUVRTYzk4ZGhBdE16VnRtbjZmVXdCUWQ1ZWZ2THAzZnRTTndaZkJOMmYzUENuUFRjcXMzZGppV2JZYjdyR2dRNU5HaEFpS0ZmcjI5ODhEREtxRlA0d0lZRE4ybjNxOUktQdIBngFBVV95cUxNekJMRnpjT0FuZ1QyWVpMUmxuTGI1aEFZVnFWV0FiNGc4UUtqNjNadV9NR1huczVsYkRiTUE2MjBCTVY0Q3l0YlhJLW1CYnQ3RUpNQUY1SFRXeG5aMHpsWkZ1OUw0UWFKM09MbGdvdC1aLWFkSS1xNnAteXJ3dkZMOFlFX0NUQ3NPWnZZcXBBUkhnSF9UZUdUMHRaVUJuQQ?oc=5"
+        },
+        {
+          "title_zh": "马拉多纳医疗团队六人被判有罪",
+          "title_en": "Six members of Maradona's medical team convicted over his death",
+          "body_zh": "阿根廷法院裁定马拉多纳医疗团队六名成员对其 2020 年去世负有刑事责任，其中三人被判「间接故意杀人」，三人被判过失杀人。",
+          "body_en": "An Argentine court convicted six members of Diego Maradona's medical team over his 2020 death — three for homicide with conditional intent by omission and three for negligent homicide.",
+          "ref": 53,
+          "source": "The Guardian World",
+          "tag": "社会",
+          "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
+        },
+        {
+          "title_zh": "贝鲁特港爆炸案发出逮捕令",
+          "title_en": "Arrest warrants issued over 2020 Beirut port blast",
+          "body_zh": "黎巴嫩法官就 2020 年贝鲁特港大爆炸发出逮捕令，起诉书指控前总理迪亚卜及 50 多名官员谋杀。已有 9 名前安全官员被捕。",
+          "body_en": "A Lebanese judge issued arrest warrants over the 2020 Beirut port blast, with an indictment accusing former PM Diab and more than 50 officials of murder. Nine former security officials have been arrested.",
+          "ref": 87,
+          "source": "Google News World",
+          "tag": "国际",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWpMeW9CMTNVQlVoX09JQVZnbWJiYWlBTU94Z3BydE5wMk9iN1lxUTh6d3NNeGVlT3REZ3lQUEVxMVJsdXg5c2tzWDRsR19kQS05UklmR0U2RnJacVZmTXFmTkZzMkkwM0hHdGg4ZjllQmtyVTdWUHhkTkFnc1luRjNZTmtNdDdCM0Zid3F3OUdMZzNvVVF1T19raHFNMGVmZ3VFWktTbXVPdGM?oc=5"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "京东集团宣布向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。",
+    "月之暗面发布 Kimi K3.2 Flash，支持百万 Tokens 上下文，针对国产芯片优化适配。",
+    "丰田确认首批全固态电池仍计划 2027 至 2028 年间推出，项目已进入产线建设阶段。"
+  ],
+  "quick_en": [
+    "JD Group announced an investment in Dreame Technology to ease its short-term funding pressure and restore operational continuity.",
+    "Moonshot AI released Kimi K3.2 Flash with a million-token context window, optimized for domestic chips.",
+    "Toyota confirmed its first all-solid-state batteries are still slated for 2027–2028, with the project now moving into production line construction."
+  ]
+}
