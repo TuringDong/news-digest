@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-26",
+  "subject": "AI 与科技日报 2026-12-26 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-25 00:00 → 2026-12-26 07:45 (UTC+8)",
+  "headline_zh": "Anacron 后门潜伏一年多；芬兰称击落俄巡航导弹；OpenAI 二次重置额度",
+  "headline_en": "Anacron backdoor lurks for a year; Finland says it downed a Russian cruise missile; OpenAI resets quotas again",
+  "sections": [
+    {
+      "title_zh": "科技与 AI",
+      "title_en": "Tech & AI",
+      "items": [
+        {
+          "title_zh": "Linux 定时任务工具 Anacron 曝后门，Ubuntu 26.10 桌面版中招",
+          "title_en": "Backdoor found in Linux scheduling tool Anacron, hits Ubuntu 26.10 desktop",
+          "body_zh": "谷歌安全研究员 Charlie Schaezlein 于 12 月 24 日披露，Anacron 中存在一处已潜伏一年多未被发现的后门。受影响软件包已进入 Debian Testing、Unstable 和 Experimental 分支，以及 Ubuntu 26.10 和 Ubuntu 27.04 开发版；Ubuntu 26.10 桌面版默认安装了受影响版本。Debian 13「Trixie」、Ubuntu 26.04 LTS 及更早版本不受影响。",
+          "body_en": "Google security researcher Charlie Schaezlein disclosed on Dec. 24 a backdoor in the Linux scheduling tool Anacron that went undetected for over a year. Affected packages have reached Debian Testing, Unstable and Experimental, plus Ubuntu 26.10 and 27.04 development builds; Ubuntu 26.10 desktop ships the affected package by default. Debian 13 \"Trixie\" and Ubuntu 26.04 LTS and earlier are unaffected.",
+          "ref": 23,
+          "source": "IT之家",
+          "tag": "安全",
+          "url": "https://www.ithome.com/1/047/772.htm"
+        },
+        {
+          "title_zh": "OpenAI 第二次重置 AI 额度，最迟北京时间 27 日早 8 点完成",
+          "title_en": "OpenAI to finish second AI quota reset by 8am Beijing time Sunday",
+          "body_zh": "OpenAI 核心产品与平台负责人 Thibault Sottiaux 在 X 上表示，已于太平洋时间 12 月 25 日下午 1 点完成一次额度重置，并将在 12 月 26 日下午 4 点（北京时间 27 日早 8 点）前完成第二次重置。这是 OpenAI 连续第二天重置额度，具体原因未在推文中说明。",
+          "body_en": "OpenAI's head of core products and platform, Thibault Sottiaux, said on X that a quota reset was completed at 1pm Pacific on Dec. 25, with a second reset due by 4pm Pacific on Dec. 26 (8am Beijing time Sunday). It marks the second consecutive day of resets; the tweet did not explain why.",
+          "ref": 24,
+          "source": "IT之家",
+          "tag": "AI",
+          "url": "https://www.ithome.com/1/047/771.htm"
+        },
+        {
+          "title_zh": "Humanoid 人形机器人下月进舍弗勒德国工厂，每天运行 16 小时",
+          "title_en": "Humanoid robots head to Schaeffler's German plants, 16 hours a day",
+          "body_zh": "据路透社 23 日报道，英国初创公司 Humanoid 的人形机器人将从下月起进入汽车零部件供应商舍弗勒在德国的两座工厂，接受 3 至 6 个月考验，每天须稳定运行 16 小时。该工业版机器人靠轮子移动、双手形似爪子，英伟达芯片负责 AI 计算，舍弗勒供应关节执行器，博世代工。",
+          "body_en": "Reuters reported on Dec. 23 that UK startup Humanoid's robots will enter two Schaeffler auto-parts plants in Germany next month for a three-to-six-month trial, running 16 hours a day. The industrial model moves on wheels with claw-like hands; Nvidia chips handle AI compute, Schaeffler supplies joint actuators and Bosch handles manufacturing.",
+          "ref": 25,
+          "source": "IT之家",
+          "tag": "硬件",
+          "url": "https://www.ithome.com/1/047/770.htm"
+        },
+        {
+          "title_zh": "2026 年欧洲诞生 57 家新独角兽，平均每周超过一家",
+          "title_en": "Europe minted 57 new unicorns in 2026, more than one a week",
+          "body_zh": "TechCrunch 回顾称，2026 年欧洲共诞生 57 家新独角兽，平均每周超过一家。这一数字显示欧洲创业生态在 AI 热潮下仍在加速产出高估值公司。",
+          "body_en": "TechCrunch's year-in-review counts 57 new European unicorns in 2026 — more than one a week. The figure suggests Europe's startup ecosystem kept minting high-valuation companies amid the AI boom.",
+          "ref": 7,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+        },
+        {
+          "title_zh": "AI 研究者「节奏性离职」成 2026 年新现象",
+          "title_en": "'Pace-quitting' becomes a 2026 AI phenomenon",
+          "body_zh": "TechCrunch 将 2026 年称为 AI 研究者「pace-quitting」之年：一批研究者因担心开发速度超过安全能力而离职，并推动监管呼声。报道认为，这可能重塑 2027 年及之后通往超级智能的竞赛格局。",
+          "body_en": "TechCrunch calls 2026 the year AI researchers began \"pace-quitting\" — leaving over fears that development is outrunning safety, fueling calls for regulation. The outlet argues this could reshape the race toward superintelligence in 2027 and beyond.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "AI",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        },
+        {
+          "title_zh": "Rabbit R1 迎来 OS3「重生」，升级为智能体操作系统",
+          "title_en": "Rabbit R1 gets an OS3 'rebirth' as an agentic operating system",
+          "body_zh": "Rabbit 为早期 AI 硬件 R1 推送 OS3 更新，称其为这款口碑不佳设备的「重生」。OS3 被定位为「agentic operating system」，此前已于 9 月登陆 macOS、Windows 和 Linux。",
+          "body_en": "Rabbit is pushing OS3 to its early AI gadget, the R1, calling it a \"rebirth\" for the poorly received hardware. Billed as an \"agentic operating system,\" OS3 previously launched on macOS, Windows and Linux in September.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "硬件",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+        },
+        {
+          "title_zh": "腾讯云联合 MiniMax 完成 20 余项沙箱优化，为大模型强化学习提速",
+          "title_en": "Tencent Cloud and MiniMax optimize 20+ sandboxes to speed up RL training",
+          "body_zh": "腾讯云与 MiniMax 宣布完成 20 余项沙箱优化，用于提升大模型强化学习训练效率。这是国内云厂商与模型公司围绕 RL 训练基础设施的一次联合优化。",
+          "body_en": "Tencent Cloud and MiniMax said they completed more than 20 sandbox optimizations aimed at speeding up reinforcement-learning training for large models. It's a joint infrastructure push between a Chinese cloud provider and a model developer around RL training.",
+          "ref": 18,
+          "source": "量子位",
+          "tag": "AI",
+          "url": "https://www.qbitai.com/2026/12/519501.html"
+        },
+        {
+          "title_zh": "荷兰禁售 Meta 智能眼镜，Meta 称将上诉",
+          "title_en": "Netherlands bans sale of Meta smart glasses; Meta to appeal",
+          "body_zh": "荷兰禁止销售 Meta 智能眼镜，Meta 表示将上诉，称该决定基于对其产品和隐私保护的「错误评估」。这是欧洲对可穿戴 AI 设备监管收紧的最新一例。",
+          "body_en": "The Netherlands has banned sales of Meta's smart glasses, and Meta said it will appeal, calling the decision based on an \"incorrect assessment\" of its products and privacy protections. It's the latest sign of tightening European scrutiny of wearable AI devices.",
+          "ref": 42,
+          "source": "BBC Business",
+          "tag": "政策",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "圣诞停火到期，俄罗斯对基辅发动导弹袭击",
+          "title_en": "Russia launches missile attack on Kyiv as Christmas ceasefire expires",
+          "body_zh": "圣诞停火到期后，俄罗斯对基辅发动导弹袭击，基辅市长 Vitaly Klitschko 报告市内发生爆炸并呼吁居民避难。此前俄乌双方已就无人机袭击互相指责违反停火。",
+          "body_en": "Russia launched a missile attack on Kyiv after the Christmas ceasefire expired, with Mayor Vitaly Klitschko reporting explosions and urging residents to shelter. Earlier, Moscow and Kyiv had traded blame over drone strikes violating the truce.",
+          "ref": 36,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "芬兰称击落物「极可能」是俄巡航导弹，并报告新领空侵犯",
+          "title_en": "Finland says downed object 'highly likely' a Russian cruise missile, reports new airspace violation",
+          "body_zh": "芬兰表示其击落的物体「极可能」是一枚俄罗斯巡航导弹，并报告一起新的俄军机涉嫌侵犯领空事件。北约表示将加强防御，芬兰总统称被击落物体很可能是俄巡航导弹。",
+          "body_en": "Finland said the object it shot down was \"highly likely\" a Russian cruise missile and reported a new airspace violation by a Russian aircraft. NATO said it would bolster defenses, and Finland's president said the downed object was likely a Russian cruise missile.",
+          "ref": 68,
+          "source": "Google News World",
+          "tag": "地缘",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+        },
+        {
+          "title_zh": "中国就美国芯片法案警告全球经济混乱",
+          "title_en": "China warns of global economic chaos over US chip law",
+          "body_zh": "中国就美国芯片立法发出警告，称其可能引发全球经济混乱。特朗普此前承认，该立法「很可能引发大规模贸易战，甚至更糟」。",
+          "body_en": "China warned that US chip legislation could trigger global economic chaos. Trump has acknowledged the law would \"likely cause a large-scale trade war, and worse.\"",
+          "ref": 37,
+          "source": "BBC World",
+          "tag": "政策",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "教皇利奥在圣诞文告中呼吁世界为人类尊严「醒来」，并警告 AI 风险。",
+    "加拿大政府警告网络攻击风险后，民众现金需求激增，部分人反映取现困难。",
+    "中央气象台继续发布寒潮蓝色预警，黑龙江、北京、山东等多地有 5~6 级风。"
+  ],
+  "quick_en": [
+    "Pope Leo used his Christmas message to urge the world to \"wake up\" for human dignity and warned about AI risks.",
+    "Cash demand jumped in Canada after Ottawa warned of cyber-attack risk, with some reporting trouble withdrawing cash.",
+    "China's meteorological center kept a blue cold-wave alert in place, with 5-6 level winds forecast across Heilongjiang, Beijing, Shandong and other regions."
+  ]
+}
