@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-30",
+  "subject": "AI 与科技日报 2026-12-30 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-29 00:00 → 2026-12-30 07:45 (UTC+8)",
+  "headline_zh": "Meta AI 官贬低人类，美袭古巴遭孤立，AI 巨头将赴国会作证",
+  "headline_en": "Meta AI chief derides humans, US strike on Cuba isolated, AI CEOs to testify",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "Meta 首席 AI 官私下称人类“太蠢”",
+          "title_en": "Meta AI chief called humans 'stupid' in private",
+          "body_zh": "《纽约时报》获取的录音显示，Meta 首席 AI 官汪滔在加州一场闭门活动上称“人类太蠢了”，并预测 AI 将取代人类劳动者。汪滔回应称言论被断章取义，本意是探讨争议性未来情景。",
+          "body_en": "A recording obtained by The New York Times captures Meta's AI chief Alexandr Wang telling a private event that humans are 'stupid' and that AI will supplant human workers. Wang said his remarks were taken out of context and meant to spark debate about controversial scenarios.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        },
+        {
+          "title_zh": "马斯克、扎克伯格等 AI 巨头将赴国会作证",
+          "title_en": "Musk, Zuckerberg, Altman, Amodei to testify before Congress",
+          "body_zh": "美国众议院能源与商业委员会民主党人宣布，将于 2 月 9 日举行新一届国会首次重大 AI 听证会，马斯克、扎克伯格、奥尔特曼和阿莫代将出席。这将是新国会民主党人主导的首场 AI 监管交锋。",
+          "body_en": "House Energy and Commerce Democrats have scheduled a February 9 hearing with Musk, Zuckerberg, Altman and Amodei — the new Congress's first major AI hearing. It sets up an early regulatory showdown led by Democrats.",
+          "ref": 80,
+          "source": "Google AI 检索",
+          "tag": "政策",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWFJVWY5OGxNUGdDcU5lbWFOVHFTUUJYTktXY0J6emtOS0FSRDJ0aEZyNnpzb2ZfTDFKUy12Z2RDOWUtbVZtbjhzTnJNcGJXdlhuV05BT3doMkg4V3NjenJ1cXVocnZTTGd3UXR4NEh4X3NyeHVKd184UTZwRURiX0k3dVRVS0M3eDJkMWpPU2xneTJTUFVkN0FkU1FGbzRvM3NST2xuYTlveE0z?oc=5"
+        },
+        {
+          "title_zh": "谷歌称 Gemini 模型代码在网络安全事件中被窃",
+          "title_en": "Google says Gemini model code stolen in cyber breach",
+          "body_zh": "谷歌向 CNBC 证实，一名攻击者在网络安全事件中窃取了 Gemini AI 模型的代码。这是又一起针对顶级 AI 公司核心资产的入侵事件。",
+          "body_en": "Google confirmed to CNBC that an attacker stole code for its Gemini AI models in a cyber breach. It is another intrusion targeting the core assets of a top AI company.",
+          "ref": 82,
+          "source": "Google AI 检索",
+          "tag": "安全",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5"
+        },
+        {
+          "title_zh": "Anthropic 工程师为 Claude 桌面版防欺诈测试道歉",
+          "title_en": "Anthropic engineer apologizes for Claude desktop anti-fraud test",
+          "body_zh": "Anthropic 在 Claude 桌面版中悄然加入系统指纹检测，被批评者质疑“堪比间谍软件”。Claude Code 团队工程师艾迪·奥斯马尼在 X 上公开道歉，承认检测范围超出实际需要、沟通不透明。",
+          "body_en": "Anthropic quietly added system fingerprinting to its Claude desktop app, drawing criticism that it resembled spyware. Claude Code engineer Eddie Osmani apologized publicly on X, admitting the detection went beyond what was needed and was poorly communicated.",
+          "ref": 33,
+          "source": "IT之家",
+          "tag": "安全",
+          "url": "https://www.ithome.com/1/049/444.htm"
+        },
+        {
+          "title_zh": "何小鹏：三到四年后人形机器人比汽车更赚钱",
+          "title_en": "He Xiaopeng: humanoid robots to out-earn cars in 3-4 years",
+          "body_zh": "小鹏汽车 CEO 何小鹏对 TechCrunch 表示，公司人形机器人业务预计在三到四年内利润超过汽车业务。小鹏自 2018 年布局机器人，汽车与人形机器人共用视觉-语言-动作系统和算力基础设施。",
+          "body_en": "XPeng CEO He Xiaopeng told TechCrunch he expects the company's humanoid robotics business to generate more profit than its automotive arm within three to four years. XPeng has built robots since 2018, sharing VLA systems and compute infrastructure with its cars.",
+          "ref": 8,
+          "source": "TechCrunch",
+          "tag": "机器人",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        },
+        {
+          "title_zh": "OpenAI 新功能支持用 iPhone 直接开发 App",
+          "title_en": "OpenAI adds iPhone-based app development",
+          "body_zh": "OpenAI 推出新功能，用户可直接在 iPhone 上开发 App，不再必须依赖 Mac。这进一步降低了移动端开发的门槛。",
+          "body_en": "OpenAI has rolled out a feature that lets users build apps directly on an iPhone, removing the need for a Mac. It further lowers the barrier to mobile development.",
+          "ref": 26,
+          "source": "量子位",
+          "tag": "AI",
+          "url": "https://www.qbitai.com/2026/12/520014.html"
+        }
+      ]
+    },
+    {
+      "title_zh": "安全与硬件",
+      "title_en": "Security & Hardware",
+      "items": [
+        {
+          "title_zh": "Linux 默认配置曝远程内核内存破坏漏洞",
+          "title_en": "Linux default config hit by remote kernel memory corruption bug",
+          "body_zh": "安全研究人员披露 ConfusedTCP 漏洞，可在 Linux 默认配置下导致远程内核内存破坏。同时，一个存在 26 年的 glibc 漏洞被公开，可让攻击者无密码获取 root 权限。",
+          "body_en": "Researchers disclosed ConfusedTCP, a flaw that causes remote kernel memory corruption on default Linux configurations. Separately, a 26-year-old glibc bug was published that lets attackers gain root without a password.",
+          "ref": 3,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+        },
+        {
+          "title_zh": "摩尔线程发布 96GB 显存 MTT S180 显卡",
+          "title_en": "Moore Threads launches 96GB MTT S180 GPU",
+          "body_zh": "摩尔线程发布 MTT S180 显卡，配备 96GB 显存。同日，美国将长鑫存储从涉军名单中移除。",
+          "body_en": "Moore Threads unveiled the MTT S180 graphics card with 96GB of memory. On the same day, the US removed CXMT from its military-linked list.",
+          "ref": 29,
+          "source": "IT之家",
+          "tag": "硬件",
+          "url": "https://www.ithome.com/1/049/448.htm"
+        },
+        {
+          "title_zh": "日媒：中国 AI 算力向华为昇腾集结",
+          "title_en": "Nikkei: Chinese AI compute converging on Huawei Ascend",
+          "body_zh": "《日经中文网》报道称，华为昇腾代工厂开工率达 97%，明年出货目标超过 200 万颗。中国 AI 算力需求正加速向华为半导体集中。",
+          "body_en": "Nikkei reports Huawei's Ascend foundry is running at 97% utilization, with a shipment target above 2 million chips next year. Chinese AI compute demand is increasingly concentrating on Huawei silicon.",
+          "ref": 29,
+          "source": "IT之家",
+          "tag": "硬件",
+          "url": "https://www.ithome.com/1/049/448.htm"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "美国袭击古巴遭安理会孤立，中俄强烈批评",
+          "title_en": "US isolated at UN over Cuba strike as China, Russia condemn",
+          "body_zh": "美国对古巴哈瓦那港口及军事设施的打击在联合国安理会紧急会议上遭到盟友与其他大国谴责，秘书长古特雷斯指其违反国际法。英国表示“无法支持”，民主党人则准备在 1 月 3 日掌控两院后向白宫施压。",
+          "body_en": "The US strike on Havana's port and military facilities drew condemnation from allies and other powers at an emergency UN Security Council meeting, with Secretary-General Guterres calling it a breach of international law. The UK said it 'can't support' the action, and Democrats are preparing to press the White House once they take both chambers on January 3.",
+          "ref": 40,
+          "source": "The Guardian World",
+          "tag": "地缘",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+        },
+        {
+          "title_zh": "Polymarket 数十个新账户在美袭古巴前下注",
+          "title_en": "Dozens of new Polymarket accounts bet on Cuba strike beforehand",
+          "body_zh": "据《卫报》报道，一家分析公司发现 61 个新建账户在美国对古巴军事行动前数小时下注，金额约 1.7 万美元，引发内幕交易担忧。",
+          "body_en": "An analytics firm found 61 newly created accounts placed bets worth about $17,000 on Polymarket hours before the US strike on Cuba, according to The Guardian, raising insider-trading concerns.",
+          "ref": 44,
+          "source": "The Guardian World",
+          "tag": "市场",
+          "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
+        },
+        {
+          "title_zh": "中国调整 2027 年部分商品关税税率税目",
+          "title_en": "China adjusts some 2027 tariff rates and categories",
+          "body_zh": "国务院关税税则委员会宣布自 2027 年 1 月 1 日起调整部分商品关税税率税目，并继续给予 42 个建交最不发达国家 100% 税目产品零关税待遇。",
+          "body_en": "China's State Council Tariff Commission will adjust some tariff rates and categories from January 1, 2027, while continuing zero-tariff treatment for 100% of tariff lines from 42 least-developed countries with diplomatic ties.",
+          "ref": 61,
+          "source": "Google 新闻中文",
+          "tag": "政策",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZV8zcXZ2Szg4c1FRUjBWcUNlT056S3NYZDB4SUNTMzNoY0szbktrcGJpNmFTSnZxOFBsY0NfTkFyTld5UWRNMmZtSzFaZnhzQ0s3Q1pyR2cwelV6N3pzSlNWNVRDcUYySHZsYUJWQ2tSakxNT19NTkdwMElTQ1daREFR?oc=5"
+        },
+        {
+          "title_zh": "宇航员第三次太空行走修复国际空间站冷却系统",
+          "title_en": "Astronauts complete third spacewalk to fix ISS cooling",
+          "body_zh": "美国宇航员阿尼尔·梅农与加拿大宇航员约书亚·库特里克完成 6.5 小时太空行走，恢复国际空间站两个外部冷却系统之一的全部功能。",
+          "body_en": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours on a spacewalk to restore full functionality to one of the ISS's two external cooling systems.",
+          "ref": 41,
+          "source": "The Guardian World",
+          "tag": "科学",
+          "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "莫桑比克一座教堂遭枪手袭击，至少 34 人死亡，援助组织称遇害者被斩首。",
+    "内塔尼亚胡在以色列大选失利后拒绝搬离总理官邸，称私人住宅安保不足。",
+    "折扣零售商 Poundstretcher 濒临破产管理，债权人给予其 10 个工作日喘息期。"
+  ],
+  "quick_en": [
+    "Gunmen opened fire in a Mozambique church, killing at least 34; an aid group says victims were beheaded.",
+    "Netanyahu is refusing to vacate the prime minister's residence after losing Israel's election, citing security at his private home.",
+    "Discount retailer Poundstretcher is on the brink of administration, with creditors granting it 10 business days of breathing room."
+  ]
+}
