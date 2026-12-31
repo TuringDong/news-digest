@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-31",
+  "subject": "AI 与科技日报 2026-12-31 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-30 00:00 → 2026-12-31 07:45 (UTC+8)",
+  "headline_zh": "谷歌Gemini代码被盗 FBI介入；SpaceX被曝蒸馏Anthropic训练Grok；美对古巴动武后宣布新年停火",
+  "headline_en": "FBI probes theft of Google Gemini code; SpaceX accused of distilling Anthropic to train Grok; US strikes Cuba, then a New Year truce",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "谷歌承认两款Gemini 4模型代码被盗，FBI介入调查",
+          "title_en": "Google confirms code theft from two Gemini 4 models; FBI investigating",
+          "body_zh": "谷歌确认，黑客在圣诞节期间的攻击中窃取了两款新发布的Gemini AI模型代码，FBI已介入调查。据《金融时报》援引知情人士报道，谷歌正与FBI合作处理此事，但被盗范围尚不清楚。这是2026年一连串与先进AI系统相关的网络攻击中的最新一起。",
+          "body_en": "Google has confirmed that hackers stole code from two recently released Gemini AI models in a Christmas-period breach, and the FBI is now investigating. The Financial Times, citing a person familiar with the matter, says Google is working with the agency, though the extent of what was taken remains unclear. It is the latest in a wave of cyberattacks tied to the rise of advanced AI systems.",
+          "ref": 16,
+          "source": "The Verge",
+          "tag": "安全",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "title_zh": "《纽约时报》曝SpaceX秘密蒸馏Anthropic模型训练Grok",
+          "title_en": "NYT: SpaceX secretly distilled Anthropic's models to train Grok",
+          "body_zh": "《纽约时报》援引五名知情人士报道，过去一年多来，SpaceX工程师和数据标注人员一直在对比Grok与Anthropic模型的回答，有时直接把Anthropic的输出喂给Grok。报道称团队原计划收集100万个示例、约5000亿个Token的编程任务数据。马斯克在X上怒斥该报是“地球最垃圾的报纸”。",
+          "body_en": "The New York Times, citing five people familiar with the matter, reports that SpaceX engineers and data labelers spent more than a year comparing Grok's answers with Anthropic's models, sometimes feeding Anthropic's outputs directly into Grok. The team reportedly aimed to collect 1 million examples, roughly 500 billion tokens, of coding-task data. Musk responded on X by calling the paper \"the worst newspaper on Earth.\"",
+          "ref": 32,
+          "source": "IT之家",
+          "tag": "AI",
+          "url": "https://www.ithome.com/1/050/073.htm"
+        },
+        {
+          "title_zh": "Meta AI负责人为私下辱骂人类言论道歉",
+          "title_en": "Meta's AI chief apologizes for calling humans 'stupid' in leaked audio",
+          "body_zh": "Meta AI负责人Alexandr Wang在一段泄露的音频中使用了侮辱性词汇，并称AI优于“愚蠢”的人类，随后公开道歉。他表示相关言论被“断章取义”。这段录音在私人活动上录制，经多家媒体曝光后引发争议。",
+          "body_en": "Meta's AI chief Alexandr Wang has apologized after leaked audio captured him using a slur and saying AI is superior to \"stupid\" humans. He said his comments had been taken \"out of context.\" The recording, from a private event, drew scrutiny after being published by multiple outlets.",
+          "ref": 55,
+          "source": "BBC Business",
+          "tag": "AI",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "谷歌再砍Pixel AI功能：Camera Coach明年1月下线",
+          "title_en": "Google scraps another hyped Pixel AI feature: Camera Coach goes in January",
+          "body_zh": "谷歌通知Pixel用户，去年随Pixel 10首发的Camera Coach拍照辅助功能将于1月31日从Pixel 10和Pixel 11的相机应用中自动移除。这是谷歌又一次撤下发布时大力宣传的AI功能。",
+          "body_en": "Google has told Pixel users that Camera Coach, the photo-assist feature that debuted with the Pixel 10 last year, will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31. It is another instance of Google pulling an AI feature it hyped at launch.",
+          "ref": 17,
+          "source": "The Verge",
+          "tag": "硬件",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+        },
+        {
+          "title_zh": "小米发布通用机器人基座模型Xiaomi-Robotics-2",
+          "title_en": "Xiaomi unveils Xiaomi-Robotics-2 general-purpose robot foundation model",
+          "body_zh": "小米12月30日发布Xiaomi-Robotics-2，称其为国内首个“真实场景开箱即用”的通用机器人基座模型。同日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式，称达成全球首个消费级人形机器人量产交付。",
+          "body_en": "Xiaomi on December 30 released Xiaomi-Robotics-2, billing it as China's first general-purpose robot foundation model that works out of the box in real-world settings. The same day, LeXiang Technology's Yuandian Robotics held a ceremony in Suzhou for the 5,000th M1 humanoid robot off its line, claiming the world's first mass delivery of consumer-grade humanoids.",
+          "ref": 30,
+          "source": "量子位",
+          "tag": "硬件",
+          "url": "https://www.qbitai.com/2026/12/520099.html"
+        },
+        {
+          "title_zh": "美国发布后量子密码后续联合声明，NIST推进算法迁移",
+          "title_en": "US issues follow-up joint statement on post-quantum cryptography as NIST pushes migration",
+          "body_zh": "美国国家安全局发布后量子密码后续联合声明，NIST同步更新密码算法迁移项目页面。这标志着美国政府在量子计算威胁下加快推动关键系统更换加密算法。",
+          "body_en": "The NSA has published a follow-up joint statement on post-quantum cryptography, alongside an updated NIST page on cryptographic algorithm transitions. The move signals a push to get critical systems off vulnerable encryption ahead of quantum computing threats.",
+          "ref": 2,
+          "source": "Hacker News",
+          "tag": "安全",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+        }
+      ]
+    },
+    {
+      "title_zh": "政策与监管",
+      "title_en": "Policy & Regulation",
+      "items": [
+        {
+          "title_zh": "Snapchat就儿童安全诉讼和解：赔3.5亿美元，青少年每日限时90分钟",
+          "title_en": "Snapchat settles child-safety suits: $350M, 90-minute daily limit for teens",
+          "body_zh": "Snapchat与美国39个州和地区达成儿童安全和解，将支付3.5亿美元，并为青少年设置每日90分钟使用上限、夜间限制以及算法信息流的新控制。BBC报道称和解金额最高可达5亿美元。这是州级监管对社交平台青少年保护施压的最新结果。",
+          "body_en": "Snapchat has settled child-safety cases with 39 US states and territories, agreeing to pay $350 million and to impose a 90-minute daily limit for teens, nighttime restrictions and new controls over its algorithmic feed. The BBC reports the total could reach $500 million. It is the latest result of state-level pressure on social platforms over teen safety.",
+          "ref": 15,
+          "source": "The Verge",
+          "tag": "监管",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+        },
+        {
+          "title_zh": "特朗普签署法案，禁止预测市场就战争与死亡下注",
+          "title_en": "Trump signs law barring prediction markets from war and death bets",
+          "body_zh": "白宫宣布特朗普已签署新立法，扩大对CFTC注册预测市场（如Kalshi和Polymarket）可提供合约的禁令范围，禁止就战争与死亡相关事件下注。此前多家法院已接连驳回此类平台“体育合约不是赌博”的主张。",
+          "body_en": "The White House says Trump has signed legislation widening the ban on contracts offered by CFTC-registered prediction markets such as Kalshi and Polymarket, barring wagers on war and death. The move follows a string of court rulings rejecting the platforms' claim that sports event contracts are not gambling.",
+          "ref": 14,
+          "source": "The Verge",
+          "tag": "政策",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+        },
+        {
+          "title_zh": "EPA暂缓关闭其在线历史档案库",
+          "title_en": "EPA backs off plan to shut its online archive",
+          "body_zh": "美国环保署原定12月31日关闭其可检索的在线档案库，现表示将暂时保留这一收录数万份历史记录的数据库。数十个健康与环境团体此前反对该计划。",
+          "body_en": "The Environmental Protection Agency had set a December 31 deadline to shutter its searchable web archive, but now says it will keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups had opposed the plan.",
+          "ref": 13,
+          "source": "The Verge",
+          "tag": "政策",
+          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "俄乌新年48小时停火生效，此前双方互施致命打击",
+          "title_en": "Ukraine-Russia New Year 48-hour ceasefire takes effect after deadly strikes",
+          "body_zh": "俄乌之间的新年48小时停火于12月31日生效，将持续到1月1日晚间。停火开始前数小时，俄军对基辅等多地发动大规模导弹和无人机袭击。俄国防部宣布新年期间特别军事行动全线临时停火。",
+          "body_en": "A 48-hour New Year ceasefire between Ukraine and Russia took effect on December 31 and runs until the evening of January 1. Hours before it began, Russia launched a huge missile and drone attack on Kyiv and other Ukrainian cities. Russia's defense ministry announced the temporary halt across the front line.",
+          "ref": 44,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "美国空袭哈瓦那后，古巴总统誓言绝不屈服",
+          "title_en": "After US strikes on Havana, Cuba's president vows never to surrender",
+          "body_zh": "美国军机本周一轰炸古巴一处军事设施后，古巴总统迪亚斯-卡内尔称袭击“荒谬”，誓言绝不“向帝国下跪”。特朗普在拉美盟友会议上承诺实现“自由的古巴”，并称鲁比奥正与古巴官员进行“极好的谈判”，但耐心“并非无限”。",
+          "body_en": "After US fighter jets bombed a Cuban military facility on Monday, President Miguel Díaz-Canel called the strike \"ridiculous\" and vowed never to \"kneel before the empire.\" Trump told a meeting of Latin American allies he would secure a \"free Cuba,\" said Rubio was holding \"extremely good talks\" with Cuban officials, and warned his patience is \"not unlimited.\"",
+          "ref": 53,
+          "source": "The Guardian World",
+          "tag": "地缘",
+          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+        },
+        {
+          "title_zh": "莫桑比克34名基督徒被斩首，主教与政府确认袭击",
+          "title_en": "Mozambique confirms attacks after 34 Christians beheaded",
+          "body_zh": "莫桑比克一名天主教主教称，超过30名基督徒被斩首，最新袭击引发多国谴责。莫桑比克政府确认针对“宗教社群”的袭击，援助组织称34名男子从教堂被绑架后遇害。",
+          "body_en": "A Catholic bishop in Mozambique says more than 30 Christians have been beheaded, drawing condemnation from countries around the world. The government confirmed attacks on \"religious communities,\" and an aid group says 34 men were kidnapped from a church and killed.",
+          "ref": 49,
+          "source": "BBC World",
+          "tag": "社会",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "全球气温再破2°C，创纪录厄尔尼诺重创太平洋两岸",
+          "title_en": "Global temperatures back above 2C as record El Niño batters the Pacific",
+          "body_zh": "全球气温已回升至工业化前水平以上逾2°C，创纪录的厄尔尼诺仍无消退迹象。太平洋地区受灾最重，致命洪水、泥石流和代价高昂的干旱同时冲击两岸国家。",
+          "body_en": "Global temperatures have returned to more than 2C above preindustrial levels as a record-breaking El Niño shows no sign of fading. The Pacific region is worst hit, with deadly floods, mudslides and costly droughts devastating countries on both sides of the ocean.",
+          "ref": 52,
+          "source": "The Guardian World",
+          "tag": "气候",
+          "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "Withings在压力下撤回对GrapheneOS的封禁决定。",
+    "Ladybird浏览器发布Windows Alpha版。",
+    "2027年第一批“国补”资金下达：400亿元支持消费品以旧换新，约490亿元支持设备更新。"
+  ],
+  "quick_en": [
+    "Withings reversed its ban on GrapheneOS after pressure.",
+    "The Ladybird browser released a Windows alpha.",
+    "China allocated its first 2027 subsidy tranche: 40 billion yuan for trade-ins and about 49 billion yuan for equipment upgrades."
+  ]
+}
