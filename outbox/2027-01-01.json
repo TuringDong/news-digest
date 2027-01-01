@@ -1,0 +1,177 @@
+{
+  "date": "2027-01-01",
+  "subject": "AI 与科技日报 2027-01-01 · Daily AI & Tech Brief",
+  "meta": "统计窗口 2026-12-31 00:00 → 2027-01-01 07:45 (UTC+8)",
+  "headline_zh": "特朗普对加拿大汽车加征35%关税；AI模型与隐私争议密集；克什米尔雪崩致31死",
+  "headline_en": "Trump raises Canadian auto tariffs to 35%; AI model and privacy rows; Kashmir avalanche kills at least 31",
+  "sections": [
+    {
+      "title_zh": "AI 前沿",
+      "title_en": "AI Frontier",
+      "items": [
+        {
+          "title_zh": "River-1-Base：2.66万亿参数开源权重模型",
+          "title_en": "River-1-Base: a 2.66T-parameter open-weight model",
+          "body_zh": "River.ai 发布 River-1-Base，参数量达 2.66 万亿，并以开放权重形式提供。若规模属实，这将是开源阵营迄今最大的模型之一，但官方尚未披露训练成本与评测细节。",
+          "body_en": "River.ai has released River-1-Base, a 2.66 trillion-parameter model with open weights. If the scale holds up, it would be among the largest open-weight models to date, though training costs and benchmark details have not been disclosed.",
+          "ref": 3,
+          "source": "Hacker News",
+          "tag": "模型",
+          "url": "https://river.ai/river-1-base"
+        },
+        {
+          "title_zh": "Claude Desktop 被指经隐蔽子域向第三方发送聊天标题",
+          "title_en": "Claude Desktop accused of sending chat titles to third-party tracker",
+          "body_zh": "一份 GitHub 证据库称，Claude Desktop 通过一个隐蔽子域，把明文聊天标题发送给第三方追踪服务 Sift。Anthropic 尚未回应，若属实，这属于用户未预期的数据外传。",
+          "body_en": "A GitHub evidence repository alleges that Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain. Anthropic has not responded; if true, it is an unexpected data leak.",
+          "ref": 5,
+          "source": "Hacker News",
+          "tag": "隐私",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        },
+        {
+          "title_zh": "ChatGPT 桌面版被指关闭训练开关仍上传本地代码",
+          "title_en": "ChatGPT desktop said to upload local code even with training off",
+          "body_zh": "一篇博客称，即使用户关闭训练与分析开关，ChatGPT 桌面版仍会上传本地代码。OpenAI 未就此置评，事件再次把“开关是否真的生效”推上桌面。",
+          "body_en": "A blog post claims ChatGPT's desktop app still uploads local code even when the training and analytics switches are turned off. OpenAI has not commented, renewing questions about whether those switches actually work.",
+          "ref": 6,
+          "source": "Hacker News",
+          "tag": "隐私",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        },
+        {
+          "title_zh": "Opus 5.6 拒绝拿 Anthropic 和 Dario 开玩笑",
+          "title_en": "Opus 5.6 refuses to joke about Anthropic or Dario",
+          "body_zh": "有用户称，Anthropic 的 Opus 5.6 拒绝参与涉及 Anthropic 或 CEO Dario Amodei 的玩笑。模型对自家公司的“自我审查”边界，正成为新的讨论焦点。",
+          "body_en": "Users report that Anthropic's Opus 5.6 declines to engage in jokes about Anthropic or CEO Dario Amodei. The model's self-censorship around its own company is becoming a fresh talking point.",
+          "ref": 1,
+          "source": "Hacker News",
+          "tag": "模型",
+          "url": "https://twitter.com/thdxr/status/2138493207973376212"
+        },
+        {
+          "title_zh": "AI 开始产出连专家都觉得陌生的数学",
+          "title_en": "AI is producing math that even experts find strange",
+          "body_zh": "TechCrunch 报道称，AI 系统正在提出一种连数学家都觉得陌生的新数学思路。文章没有给出可验证的论文细节，但“AI 自主提出数学概念”已从设想变成需要认真对待的议题。",
+          "body_en": "TechCrunch reports that AI systems are now proposing a strange new kind of math that even experts find unfamiliar. The piece offers no verifiable paper details, but AI-originated mathematical ideas are moving from speculation to something worth taking seriously.",
+          "ref": 7,
+          "source": "TechCrunch",
+          "tag": "研究",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        },
+        {
+          "title_zh": "2026 年新增近 190 家独角兽，AI 是主引擎",
+          "title_en": "Nearly 190 new unicorns minted in 2026, with AI as the engine",
+          "body_zh": "TechCrunch 统计，2026 年全球共有近 190 家初创公司跻身独角兽，AI 投资热潮让“每月都有新独角兽”成为常态。名单本身也说明，资本集中度正在向 AI 赛道倾斜。",
+          "body_en": "TechCrunch counts nearly 190 startups that reached unicorn status in 2026, with the AI investment frenzy making new unicorns a monthly occurrence. The list also shows capital concentrating ever more sharply in AI.",
+          "ref": 11,
+          "source": "TechCrunch",
+          "tag": "市场",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+        },
+        {
+          "title_zh": "FAA 与 AI 公司 Air Space Intelligence 达成潜在入股协议",
+          "title_en": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+          "body_zh": "美国联邦航空管理局（FAA）与 AI 公司 Air Space Intelligence 达成协议，可能获得后者股份。监管机构直接入股被监管的 AI 供应商，这种安排并不常见，具体条款尚待披露。",
+          "body_en": "The FAA has struck a deal that could give it an equity stake in AI firm Air Space Intelligence. A regulator taking a stake in an AI supplier it oversees is unusual, and the terms have yet to be disclosed.",
+          "ref": 88,
+          "source": "Google AI 检索",
+          "tag": "政策",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5"
+        }
+      ]
+    },
+    {
+      "title_zh": "安全与硬件",
+      "title_en": "Security & Hardware",
+      "items": [
+        {
+          "title_zh": "黑客加紧开发 iOS 漏洞工具，3.5 亿部 iPhone 受威胁",
+          "title_en": "Hackers race to weaponize iOS flaws, putting 350M iPhones at risk",
+          "body_zh": "移动安全公司 iVerify 与浏览器安全公司 Report URI 的研究人员警告，一伙身份不明的黑客正把两个近期漏洞串联成名为“d0wnp0ur”的利用工具包，反复测试改进。一旦得手，攻击者可窃取网络流量数据，绕过密码、短信验证码乃至安全密钥直接登录账户。",
+          "body_en": "Researchers at iVerify and Report URI warn that unidentified hackers are chaining two recently found flaws into an exploit kit dubbed 'd0wnp0ur', iterating on the code. Success could let attackers steal traffic data and bypass passwords, SMS codes and even security keys to log into accounts.",
+          "ref": 25,
+          "source": "IT之家",
+          "tag": "安全",
+          "url": "https://www.ithome.com/1/050/674.htm"
+        },
+        {
+          "title_zh": "AMD RDNA 5 样卡伪装成 RX 9070 测试，锁死 1GHz",
+          "title_en": "AMD RDNA 5 samples spotted disguised as RX 9070, locked at 1GHz",
+          "body_zh": "据 Wccftech 报道，AMD 代号 AlphaTrion2 的新一代 GPU 早期工程样品被伪装成现款 Radeon RX 9070 等型号进行测试，目前主要验证 44、48、64 个计算单元三种配置。样品还被故意锁在 1GHz，以隐藏真实性能。",
+          "body_en": "Wccftech reports that early AMD AlphaTrion2 GPU samples are being tested under the guise of current Radeon RX 9070 and ATLite models, covering 44, 48 and 64 compute-unit configurations. The samples are reportedly locked at 1GHz to hide their real performance.",
+          "ref": 26,
+          "source": "IT之家",
+          "tag": "硬件",
+          "url": "https://www.ithome.com/1/050/673.htm"
+        },
+        {
+          "title_zh": "中国 11 月手机出货量同比暴跌 30.7%",
+          "title_en": "China's November phone shipments plunge 30.7% year on year",
+          "body_zh": "中国信通院数据显示，2026 年 11 月国内手机出货量 2090.3 万部，同比下降 30.7%，其中 5G 手机 1927 万部，下降 30.2%。1—11 月累计出货 2.39 亿部，同比下降 15.2%，厂商集体进入减速状态。",
+          "body_en": "CAICT data shows China's November phone shipments fell 30.7% year on year to 20.9 million units, with 5G handsets down 30.2% to 19.27 million. Cumulative shipments for January-November were 239 million, down 15.2%, as vendors broadly hit the brakes.",
+          "ref": 28,
+          "source": "IT之家",
+          "tag": "市场",
+          "url": "https://www.ithome.com/1/050/670.htm"
+        }
+      ]
+    },
+    {
+      "title_zh": "其他要闻",
+      "title_en": "Beyond Tech",
+      "items": [
+        {
+          "title_zh": "特朗普将加拿大汽车及零部件关税上调至 35%",
+          "title_en": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+          "body_zh": "白宫宣布，特朗普把加拿大乘用车和汽车零部件关税从 25% 提高到 35%，但未达到他此前威胁的翻倍水平。专家称，此举可能扰乱北美汽车产业链，而北美是全球第二大汽车产区。",
+          "body_en": "The White House said Trump raised tariffs on Canadian passenger vehicles and auto parts to 35% from 25%, stopping short of his earlier threat to double them. Experts say the move could disrupt North America's auto sector, the world's second-largest behind China.",
+          "ref": 46,
+          "source": "The Guardian World",
+          "tag": "贸易",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        },
+        {
+          "title_zh": "克什米尔雪崩掩埋村庄，至少 31 人死亡",
+          "title_en": "Avalanche buries Kashmir village, killing at least 31",
+          "body_zh": "一场大规模雪崩袭击克什米尔一处偏远山谷，掩埋村庄，至少 31 人死亡，另有数十人失踪，搜救仍在继续。当地遭遇数十年来最强降雪，死亡人数可能进一步上升。",
+          "body_en": "A massive avalanche struck a remote Kashmir valley, burying a village and killing at least 31 people, with dozens more missing as rescue efforts continue. The region has seen its heaviest snowfall in decades, and the toll could rise.",
+          "ref": 41,
+          "source": "BBC World",
+          "tag": "灾害",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "特朗普签署法案，禁止中国汽车进入美国市场",
+          "title_en": "Trump signs bill banning Chinese cars from the US market",
+          "body_zh": "特朗普签署立法，禁止中国汽车进入美国市场，理由是国家安全与就业担忧。这是华盛顿数十年来在汽车行业采取的最大动作之一，具体执行细节尚待明确。",
+          "body_en": "Trump signed legislation barring Chinese cars from the US market, citing national security and jobs concerns. It is one of Washington's biggest motor-industry actions in decades, though enforcement details remain unclear.",
+          "ref": 51,
+          "source": "BBC Business",
+          "tag": "政策",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title_zh": "伊朗警告“子弹上膛”，油价跳涨逾 6%",
+          "title_en": "Iran warns it is 'locked and loaded' as oil jumps more than 6%",
+          "body_zh": "伊朗警告称已“子弹上膛”，此前有报道称特朗普在周三会议上讨论了恢复大规模对伊军事行动。受此影响，油价上涨超过 6%。",
+          "body_en": "Iran warned it is 'locked and loaded' after reports that Trump discussed resuming major combat operations against Iran at a Wednesday meeting. Oil prices jumped more than 6% on the news.",
+          "ref": 42,
+          "source": "BBC World",
+          "tag": "地缘",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "quick_zh": [
+    "俄乌 48 小时新年停火大体维持，双方交换更多战俘，乌方称首日有 3 人死亡。",
+    "泽连斯基解除前总司令扎卢日内驻英大使职务。",
+    "2026 年贺岁档电影票房超过 19 亿元。"
+  ],
+  "quick_en": [
+    "A 48-hour New Year truce between Russia and Ukraine largely holds as the sides exchange more prisoners; Ukraine says three people were killed on day one.",
+    "Zelenskiy dismissed former commander-in-chief Zaluzhnyi as ambassador to Britain.",
+    "China's 2026 New Year film season box office topped 1.9 billion yuan."
+  ]
+}
